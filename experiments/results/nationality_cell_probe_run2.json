@@ -1,0 +1,88 @@
+{
+  "checkpoint": "checkpoints\\context_only_run2\\model.pth",
+  "checkpoint_sha256": "d8caf1aad055bcac2b78e433041a890f627f2d758e215d0e209093f338cadc0e",
+  "predictions_sha256": "7707899f2ceafdc817e0829bdeba1aa487724196cf93643aba4461a02b91443a",
+  "tokenizer_sha256": "4d02481de67962676a5e9f10766520e4fcb5e8877695a1750c66c9b10d3a2be7",
+  "torch_version": "2.14.1+cpu",
+  "device": "cpu",
+  "threads": 2,
+  "decode": {
+    "method": "greedy",
+    "max_new_tokens": 48
+  },
+  "source_player_id": 900000000,
+  "source_transfer_date": "2020-01-01",
+  "original_prediction_reproduced": true,
+  "weights_unchanged": true,
+  "results": [
+    {
+      "nationality_cell": "Testland A",
+      "expected_answer": "Testland A",
+      "prompt": "Player ID,Player Name,Date of Birth,Country of Citizenship,Height (cm),Position,Current Club,Transfer Date,From Club,To Club,Transfer Season,Transfer Fee,Market Value (EUR)\n900000000,Synthetic Player 0,2000-02-01,Testland A,177,Defender,Synthetic Club 13,2020-01-01,Synthetic Club 2,Synthetic Club 11,20/21,860000,950000\n\n\nplayer_id=900000000|transfer_date=2020-01-01|field=country_of_citizenship|answer=",
+      "input_tokens": 405,
+      "prediction": "Testland C",
+      "token_ids": [
+        61,
+        78,
+        92,
+        93,
+        85,
+        74,
+        87,
+        77,
+        9,
+        44,
+        2
+      ],
+      "stop_reason": "eos",
+      "correct": false
+    },
+    {
+      "nationality_cell": "Testland B",
+      "expected_answer": "Testland B",
+      "prompt": "Player ID,Player Name,Date of Birth,Country of Citizenship,Height (cm),Position,Current Club,Transfer Date,From Club,To Club,Transfer Season,Transfer Fee,Market Value (EUR)\n900000000,Synthetic Player 0,2000-02-01,Testland B,177,Defender,Synthetic Club 13,2020-01-01,Synthetic Club 2,Synthetic Club 11,20/21,860000,950000\n\n\nplayer_id=900000000|transfer_date=2020-01-01|field=country_of_citizenship|answer=",
+      "input_tokens": 405,
+      "prediction": "Testland C",
+      "token_ids": [
+        61,
+        78,
+        92,
+        93,
+        85,
+        74,
+        87,
+        77,
+        9,
+        44,
+        2
+      ],
+      "stop_reason": "eos",
+      "correct": false
+    },
+    {
+      "nationality_cell": "Testland C",
+      "expected_answer": "Testland C",
+      "prompt": "Player ID,Player Name,Date of Birth,Country of Citizenship,Height (cm),Position,Current Club,Transfer Date,From Club,To Club,Transfer Season,Transfer Fee,Market Value (EUR)\n900000000,Synthetic Player 0,2000-02-01,Testland C,177,Defender,Synthetic Club 13,2020-01-01,Synthetic Club 2,Synthetic Club 11,20/21,860000,950000\n\n\nplayer_id=900000000|transfer_date=2020-01-01|field=country_of_citizenship|answer=",
+      "input_tokens": 405,
+      "prediction": "Testland C",
+      "token_ids": [
+        61,
+        78,
+        92,
+        93,
+        85,
+        74,
+        87,
+        77,
+        9,
+        44,
+        2
+      ],
+      "stop_reason": "eos",
+      "correct": true
+    }
+  ],
+  "correct": 1,
+  "total": 3,
+  "limitation": "One checkpoint, one record, one field and one format; not an independent test set or a causal claim about all internal representations."
+}

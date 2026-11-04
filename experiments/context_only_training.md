@@ -159,6 +159,57 @@ so the single correct validation answer does not yet demonstrate reliable
 information extraction. Recorded the evidence and planned a controlled input-change
 test before further training.
 
+## Follow-up 2 — controlled nationality-cell edit (November 3, 2026)
+
+**Question:** Does the saved run 2 model change its answer when only the nationality
+cell of the previously correct tabular validation record changes?
+
+**Method:** Loaded the existing checkpoint and its saved tokenizer on CPU. First
+reproduced the original prediction and stop reason. Kept player ID 900000000,
+transfer date 2020-01-01, the query, all other cells, model weights and greedy
+decoding fixed. Replaced only `Country of Citizenship` with `Testland A`,
+`Testland B`, or `Testland C`. Each prompt has 405 input tokens, including BOS;
+the generation budget remained 48 tokens. No training was performed. Expected
+answers follow the edited cell, not the original dataset label.
+
+| Nationality cell / expected answer | Generated answer | Stop reason | Exact match |
+| --- | --- | --- | --- |
+| Testland A | Testland C | eos | No |
+| Testland B | Testland C | eos | No |
+| Testland C (original) | Testland C | eos | Yes |
+
+**Observed:** All three variants generated `Testland C`. The unedited control
+reproduced the saved prediction; the checkpoint file hash was unchanged.
+
+**Interpretation:** For this specific record and query, the decoded answer does
+not track the nationality cell. The original correct answer is therefore not
+convincing evidence of cell-value extraction. This does not prove every internal
+activation is insensitive to the edit, nor that the model never uses context.
+The 1/3 match is a consequence of this controlled three-value probe, not a new
+estimate of general validation accuracy. Three edits to one record are not three
+independent held-out players, and this is not a format comparison.
+
+**Reproduction:**
+
+```powershell
+.venv\Scripts\python.exe -m src.modeling.probe_nationality
+```
+
+The command refuses to overwrite prior evidence; use `--out` with a new JSON path
+for another run. Full edited prompts, outputs, token IDs, settings and source
+hashes are committed in `experiments/results/nationality_cell_probe_run2.json`.
+Cell-edit isolation is covered by tests in `tests/test_nationality_probe.py`.
+
+**Proposed next step, not yet performed:** Inspect how nationality answers are
+distributed in synthetic training data and compare model outputs on more records
+before choosing a simpler, balanced context-reading diagnostic. No extra training
+or hyperparameter changes were made in this step.
+
+**Activity-log note:** Ran a controlled input-change test on the saved model by
+changing only one nationality cell. The model answered `Testland C` for all three
+values, suggesting the previously correct answer did not reflect reliable reading
+of that cell. Saved reproducible code, raw evidence and the limited conclusion.
+
 ## Notes on reporting and preservation
 
 - Existing `summary.json` files still contain an old limitation sentence referring
