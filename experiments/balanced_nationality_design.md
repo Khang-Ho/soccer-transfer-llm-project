@@ -151,3 +151,79 @@ Preserve the output folder because `data/` is ignored by Git.
 
 After successful execution, record this as data preparation and validation only.
 Do not report model accuracy; no training or generation happens in these commands.
+
+## User-confirmed preparation and preview
+
+The user provided terminal screenshots showing successful generation and
+`--check-only`: 36 train prompts (12 A/B/C each), 18 validation prompts (6 each),
+and 162 input tokens per prompt. The validation preview showed the same ID/date
+and query across three variants, differing only in the nationality cell, with
+expected answers clearly outside the prompt. These are preparation checks,
+not model-performance results. A focused unit-test result was not provided in
+those screenshots, so no executed-test count is claimed here.
+
+## Balanced runner implementation — awaiting user execution
+
+Added `src/modeling/train_balanced_nationality.py` and four focused tests in
+`tests/test_balanced_runner.py`. No tests or training were executed by the
+assistant for this step. Code is committed for the user to test and run.
+
+The runner checks prepared-file hashes, tokenizer/source hashes and triplet
+invariants before creating a new run directory. It snapshots the examples,
+tokenizer, data manifest, code/input hashes and configuration. It initializes a
+fresh CPU model using the fixed architecture and settings above, without loading
+an earlier checkpoint. Training order has a dedicated random generator, separate
+from evaluation. No early stopping is used. Results are conditional on the chosen
+development settings and seed.
+
+It evaluates all 54 prompts both before and after training, retaining raw prompts,
+expected answers, generated token IDs, decoded answers and stop reasons. The
+teacher-forced loss is distinct from free generation; generation receives only
+the prompt. Scoring recomputes correctness from exact output plus EOS and reports
+per-class performance, complete-triplet counts, and constant-C reference scores.
+The final checkpoint is reloaded; logits and all 54 final predictions must match.
+The final PASS line verifies persistence, not learning success.
+
+From the project root, first run:
+
+```powershell
+.venv\Scripts\python.exe -m unittest discover -s tests -p test_balanced_runner.py -v
+```
+
+Expected: four tests pass. They check perfect scoring, constant-answer scoring,
+EOS and complete-triplet requirements, and that generation does not receive an
+appended expected answer. Stop and report any failure before training.
+
+Then run the fixed-budget experiment:
+
+```powershell
+.venv\Scripts\python.exe -m src.modeling.train_balanced_nationality --steps 1000 --seed 42 --out checkpoints/balanced_nationality_run1
+```
+
+The runner does not overwrite an existing run directory. Output phases:
+
+1. Data counts and parameter count (expected 36/18 and 99,136).
+2. BEFORE evaluation of all train/validation prompts, saved immediately.
+3. Training progress at step 1, every 100 updates and the final step.
+4. AFTER evaluation, checkpoint reload check, then FINAL SUMMARY.
+
+Capture the command, test outcome, BEFORE results, final training progress and
+AFTER/FINAL SUMMARY. In particular retain per-split loss, exact-match counts,
+per-class scores, complete-triplet counts and stop reasons. Use the saved JSON
+files if the summary is too long for one screenshot; do not omit failures.
+
+Files under the run directory:
+
+- `config.json`, `data_manifest.json`, `tokenizer.json`: provenance/settings.
+- `train_examples.jsonl`, `validation_examples.jsonl`: exact examples used.
+- `initial_model.pth`, `model.pth`: initial and final weights (final also includes
+  optimizer, random and sampler states; automatic resume is not implemented).
+- `metrics.jsonl`: every optimizer update, loss and gradient norm.
+- `predictions_before.jsonl`, `predictions_after.jsonl`: all 54 raw generations
+  at each stage, with expected answers and exact-match flags.
+- `evaluation_before.json`, `evaluation_after.json`: separate stage summaries.
+- `summary.json`: combined report and checkpoint verification.
+
+The user must preserve this run directory separately because `checkpoints/` is
+ignored by Git. No accuracy or training outcome is recorded until the user runs
+the command and shares the results.
