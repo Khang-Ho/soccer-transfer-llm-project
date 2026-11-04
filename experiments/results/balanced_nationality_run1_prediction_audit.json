@@ -1,0 +1,300 @@
+{
+  "method": "Read saved outputs only; no inference or training. First validation group in saved order; all B examples also counted.",
+  "source_hashes": {
+    "checkpoints\\balanced_nationality_run1\\summary.json": "3e1a75165bb3497b06762d14b108819e8879c24b5dd5d63dc02416955c0f02e3",
+    "checkpoints\\balanced_nationality_run1\\predictions_after.jsonl": "bb24ced440d9cedc9e838348cd0a88272021c4a968cc01f5cf0d5bf25315240c",
+    "checkpoints\\balanced_nationality_run1\\config.json": "668256383c38258a93972db4847018518ee45d2fa6ab9d5fa2f280ab0ae877fe"
+  },
+  "selected_validation_triplet": [
+    {
+      "example_id": "validation_910000000_A",
+      "group_id": "player_910000000",
+      "split": "validation",
+      "player_id": 910000000,
+      "transfer_date": "2020-01-01",
+      "target_field": "Country of Citizenship",
+      "mode": "context",
+      "structure": "tabular",
+      "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000000,2020-01-01,Testland A\n\nplayer_id=910000000|transfer_date=2020-01-01|field=country_of_citizenship|answer=",
+      "answer": "Testland A",
+      "prediction": "Testland A",
+      "generated_token_ids": [
+        61,
+        78,
+        92,
+        93,
+        85,
+        74,
+        87,
+        77,
+        9,
+        42,
+        2
+      ],
+      "stop_reason": "eos",
+      "correct": true
+    },
+    {
+      "example_id": "validation_910000000_B",
+      "group_id": "player_910000000",
+      "split": "validation",
+      "player_id": 910000000,
+      "transfer_date": "2020-01-01",
+      "target_field": "Country of Citizenship",
+      "mode": "context",
+      "structure": "tabular",
+      "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000000,2020-01-01,Testland B\n\nplayer_id=910000000|transfer_date=2020-01-01|field=country_of_citizenship|answer=",
+      "answer": "Testland B",
+      "prediction": "Testland C",
+      "generated_token_ids": [
+        61,
+        78,
+        92,
+        93,
+        85,
+        74,
+        87,
+        77,
+        9,
+        44,
+        2
+      ],
+      "stop_reason": "eos",
+      "correct": false
+    },
+    {
+      "example_id": "validation_910000000_C",
+      "group_id": "player_910000000",
+      "split": "validation",
+      "player_id": 910000000,
+      "transfer_date": "2020-01-01",
+      "target_field": "Country of Citizenship",
+      "mode": "context",
+      "structure": "tabular",
+      "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000000,2020-01-01,Testland C\n\nplayer_id=910000000|transfer_date=2020-01-01|field=country_of_citizenship|answer=",
+      "answer": "Testland C",
+      "prediction": "Testland C",
+      "generated_token_ids": [
+        61,
+        78,
+        92,
+        93,
+        85,
+        74,
+        87,
+        77,
+        9,
+        44,
+        2
+      ],
+      "stop_reason": "eos",
+      "correct": true
+    }
+  ],
+  "all_output_counts": {
+    "train": [
+      {
+        "expected": "Testland A",
+        "prediction": "Testland A",
+        "stop_reason": "eos",
+        "count": 12
+      },
+      {
+        "expected": "Testland B",
+        "prediction": "Testland C",
+        "stop_reason": "eos",
+        "count": 12
+      },
+      {
+        "expected": "Testland C",
+        "prediction": "Testland C",
+        "stop_reason": "eos",
+        "count": 12
+      }
+    ],
+    "validation": [
+      {
+        "expected": "Testland A",
+        "prediction": "Testland A",
+        "stop_reason": "eos",
+        "count": 6
+      },
+      {
+        "expected": "Testland B",
+        "prediction": "Testland C",
+        "stop_reason": "eos",
+        "count": 6
+      },
+      {
+        "expected": "Testland C",
+        "prediction": "Testland C",
+        "stop_reason": "eos",
+        "count": 6
+      }
+    ]
+  },
+  "saved_summary": {
+    "before": {
+      "train": {
+        "loss": 4.818498876359728,
+        "exact_match": {
+          "correct": 0,
+          "total": 36,
+          "accuracy_percent": 0.0
+        },
+        "by_class": {
+          "Testland A": {
+            "correct": 0,
+            "total": 12,
+            "accuracy_percent": 0.0
+          },
+          "Testland B": {
+            "correct": 0,
+            "total": 12,
+            "accuracy_percent": 0.0
+          },
+          "Testland C": {
+            "correct": 0,
+            "total": 12,
+            "accuracy_percent": 0.0
+          }
+        },
+        "complete_triplets": {
+          "correct": 0,
+          "total": 12
+        },
+        "stop_reasons": {
+          "eos": 36
+        },
+        "always_C_reference": {
+          "correct": 12,
+          "total": 36,
+          "accuracy_percent": 33.333333333333336,
+          "complete_triplets": 0
+        }
+      },
+      "validation": {
+        "loss": 4.818236774868435,
+        "exact_match": {
+          "correct": 0,
+          "total": 18,
+          "accuracy_percent": 0.0
+        },
+        "by_class": {
+          "Testland A": {
+            "correct": 0,
+            "total": 6,
+            "accuracy_percent": 0.0
+          },
+          "Testland B": {
+            "correct": 0,
+            "total": 6,
+            "accuracy_percent": 0.0
+          },
+          "Testland C": {
+            "correct": 0,
+            "total": 6,
+            "accuracy_percent": 0.0
+          }
+        },
+        "complete_triplets": {
+          "correct": 0,
+          "total": 6
+        },
+        "stop_reasons": {
+          "eos": 18
+        },
+        "always_C_reference": {
+          "correct": 6,
+          "total": 18,
+          "accuracy_percent": 33.333333333333336,
+          "complete_triplets": 0
+        }
+      }
+    },
+    "after": {
+      "train": {
+        "loss": 0.044270722195506096,
+        "exact_match": {
+          "correct": 24,
+          "total": 36,
+          "accuracy_percent": 66.66666666666667
+        },
+        "by_class": {
+          "Testland A": {
+            "correct": 12,
+            "total": 12,
+            "accuracy_percent": 100.0
+          },
+          "Testland B": {
+            "correct": 0,
+            "total": 12,
+            "accuracy_percent": 0.0
+          },
+          "Testland C": {
+            "correct": 12,
+            "total": 12,
+            "accuracy_percent": 100.0
+          }
+        },
+        "complete_triplets": {
+          "correct": 0,
+          "total": 12
+        },
+        "stop_reasons": {
+          "eos": 36
+        },
+        "always_C_reference": {
+          "correct": 12,
+          "total": 36,
+          "accuracy_percent": 33.333333333333336,
+          "complete_triplets": 0
+        }
+      },
+      "validation": {
+        "loss": 0.04426918344365226,
+        "exact_match": {
+          "correct": 12,
+          "total": 18,
+          "accuracy_percent": 66.66666666666667
+        },
+        "by_class": {
+          "Testland A": {
+            "correct": 6,
+            "total": 6,
+            "accuracy_percent": 100.0
+          },
+          "Testland B": {
+            "correct": 0,
+            "total": 6,
+            "accuracy_percent": 0.0
+          },
+          "Testland C": {
+            "correct": 6,
+            "total": 6,
+            "accuracy_percent": 100.0
+          }
+        },
+        "complete_triplets": {
+          "correct": 0,
+          "total": 6
+        },
+        "stop_reasons": {
+          "eos": 18
+        },
+        "always_C_reference": {
+          "correct": 6,
+          "total": 18,
+          "accuracy_percent": 33.333333333333336,
+          "complete_triplets": 0
+        }
+      }
+    },
+    "steps": 1000,
+    "elapsed_seconds": 34.538464499997644,
+    "checkpoint_logits_match": true,
+    "checkpoint_all_predictions_match": true,
+    "limitation": "Small one-field, one-format development task. Related triplets are not independent players. Does not establish full-record extraction, query-only recall or representation superiority."
+  },
+  "limitation": "A single seed and simplified fixed-format task; B-to-C confusion observed, mechanism untested."
+}

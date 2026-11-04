@@ -1,7 +1,8 @@
 # Balanced nationality-reading diagnostic
 
-Designed November 4, 2026. Status: preparation code written; user execution and
-result inspection pending. No generated-data or training result is claimed yet.
+Designed November 4, 2026. Status: user has generated/checked the data and executed
+run 1; results and follow-up inspection are in `balanced_nationality_results.md`.
+The implementation notes below retain their original pending-execution context.
 
 ## Question and scope
 
