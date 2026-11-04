@@ -90,3 +90,45 @@ from the balanced experiment. Every B answer was generated as C in both train
 and validation, while A/C were correct and all outputs ended normally. Recorded
 the systematic confusion and why low loss and 66.7% accuracy do not establish
 complete three-way extraction.
+
+## Inspection 2 — final-letter probability probe prepared; user run pending
+
+Code: `src/modeling/probe_nationality_probabilities.py`, with three focused tests
+in `tests/test_letter_probabilities.py`. Neither tests nor inference were run by
+the assistant for this step. No probability findings are claimed yet.
+
+The script loads run 1's final checkpoint and tokenizer on CPU and checks its saved
+input snapshots. It reproduces all 54 saved free generations before interpreting
+the probe, then evaluates each prompt with the fixed answer prefix `Testland `.
+The final letter A/B/C and EOS are not appended. It reports full-vocabulary softmax
+probabilities for A, B, C and the remaining vocabulary, alongside the C-minus-B
+probability difference (percentage points) and logit difference. It does not
+renormalize probabilities over the three country letters. The displayed greedy
+token excludes PAD/BOS/UNK, matching the generation implementation.
+
+The report includes the previously inspected validation triplet, every example's
+probabilities, per-split summaries for all B cases, source hashes and original
+outputs. It also notes whether free generation used the forced prefix; conditional
+probabilities should not be confused with the actual trajectory if it did not.
+A positive C-minus-B difference means C has greater next-token probability at
+this position, not that the cause of training failure has been established.
+
+User commands, from the project root:
+
+```powershell
+.venv\Scripts\python.exe -m unittest discover -s tests -p test_letter_probabilities.py -v
+.venv\Scripts\python.exe -m src.modeling.probe_nationality_probabilities
+```
+
+Run the second command only if all three tests pass. This is inference only;
+there is no optimizer or training. The default result file is
+`experiments/results/balanced_nationality_run1_letter_probabilities.json`.
+Existing output files are not overwritten; use a fresh `--out` filename to repeat.
+
+Save screenshots of tests, the three validation-triplet probability lines, the
+train/validation B summaries, and the final reproduction PASS line. The JSON file
+is in a Git-trackable evidence directory, but is not committed automatically when
+the user runs the script. Review results before interpreting margins or changing
+training. A narrow margin can suggest a locally borderline decoding choice;
+it does not guarantee that more training will fix it. These probabilities are
+conditional next-token scores, not calibrated confidence or whole-answer accuracy.
