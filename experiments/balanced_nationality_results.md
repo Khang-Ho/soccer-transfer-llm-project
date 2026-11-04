@@ -132,3 +132,63 @@ the user runs the script. Review results before interpreting margins or changing
 training. A narrow margin can suggest a locally borderline decoding choice;
 it does not guarantee that more training will fix it. These probabilities are
 conditional next-token scores, not calibrated confidence or whole-answer accuracy.
+
+## Inspection 2 results — user-executed probability probe
+
+The user ran the probability probe and supplied its terminal output. The saved
+JSON was read to verify the values below; no new model inference or training was
+performed during report preparation. A unit-test outcome was not provided with
+this screenshot, so no executed-test count is claimed here.
+
+The script reproduced all 54 stored free generations and confirmed the checkpoint
+file was unchanged. All saved free generations start with the same `Testland `
+prefix used by the diagnostic. Probabilities below are full-vocabulary next-token
+probabilities conditioned on that prefix, not normalized over A/B/C alone.
+
+| Validation record's cell | P(A) | P(B) | P(C) | C minus B (percentage points) | Greedy letter |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Testland A | 99.5581% | 0.0308% | 0.0584% | 0.0276 | A |
+| Testland B | 0.1764% | 49.3369% | 49.6717% | 0.3348 | C |
+| Testland C | 0.1805% | 49.2556% | 49.7570% | 0.5014 | C |
+
+This is the matched validation group `player_910000000`. The remaining probability
+mass belongs to other vocabulary tokens. The positive C-minus-B difference on
+the A row does not imply C wins there: A has by far the largest probability.
+
+Across all examples whose expected answer is B:
+
+| Split | B cases | Mean P(B) | Mean P(C) | C-minus-B margin range (percentage points) | Cases where C is greedy winner |
+| --- | ---: | ---: | ---: | --- | ---: |
+| Train | 12 | 49.3030% | 49.7007% | 0.1918 to 0.5868 | 12/12 |
+| Validation | 6 | 49.3188% | 49.6869% | 0.2500 to 0.4796 | 6/6 |
+
+**Interpretation:** At the inspected answer-letter position, C consistently wins
+over B by a small margin, explaining the saved greedy B-to-C substitutions. B and
+C contexts produce very similar B/C probabilities in the selected triplet, whereas
+A is strongly distinguished. The learned context discrimination is incomplete;
+this is more informative than describing the model as simply confident in C.
+These scores do not establish a training mechanism, calibrated confidence, or a
+guarantee that extra training will resolve the confusion. Switching to sampling
+could occasionally emit B without demonstrating more reliable reading.
+
+**Evidence:** Full user-generated probe output is committed as
+`results/balanced_nationality_run1_letter_probabilities.json`, including source
+hashes, all 54 conditional distributions and the reproduction checks.
+
+**Proposed next experiment — not implemented or run as part of this step:** Repeat
+the balanced task from scratch with a fixed budget of 3,000 updates instead of
+1,000. Keep seed 42, the same examples, tokenizer, architecture, dropout, learning
+rate, optimizer, batch size and greedy decoding. Use a new output directory.
+This tests the hypothesis that the current optimization budget is insufficient;
+it does not assume that hypothesis is correct. Score per-class exact match and
+complete triplets on both full splits, then inspect B/C probabilities on the new
+checkpoint if necessary. Compare saved settings and, where reproducible, the
+overlapping initial training trajectory. Do not early-stop or alter settings based
+on intermediate validation results. Even improvement cannot establish the best
+budget or eliminate the need for additional seeds and broader tasks.
+
+**Activity-log note:** Ran a next-letter probability diagnostic on the saved model.
+For B examples, B and C received nearly equal probabilities, but C consistently
+ranked slightly higher, explaining the greedy decoding errors. A was clearly
+distinguished in the inspected triplet. Documented the unresolved B/C confusion
+and proposed a controlled training-budget comparison without running it yet.
