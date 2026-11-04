@@ -114,6 +114,51 @@ explain the match. These results do not support ranking the four representations
 - Decide the next diagnostic from these observations, rather than changing several
   hyperparameters at once.
 
+## Follow-up 1 — inspect nationality predictions (November 3, 2026)
+
+**Question:** Does the single correct validation answer provide evidence that the
+model reads nationality from the input, or is it consistent with a repeated output?
+
+**Method:** Read all eight `Country of Citizenship` entries in run 2's saved
+`predictions.jsonl`. No model weights, prompts, generation settings or training
+data were changed; no additional training or inference was performed.
+
+The diagnostic subset uses player 900000007 on train (expected `Testland B`)
+and player 900000000 on validation (expected `Testland C`). It contains four
+representations of each record, not eight independent players.
+
+| Representation | Train prediction | Validation prediction | Train correct | Validation correct | Stop reason on both |
+| --- | --- | --- | --- | --- | --- |
+| Tabular | `Testland C` | `Testland C` | No | Yes | `eos` |
+| Key-value | `Syntlub Club Club Club Club Club Club Club Cetic` | `Syntlub Club Club Club Club Club Club Club Cetic` | No | No | `max_new_tokens` |
+| Flat | `1` | `1` | No | No | `eos` |
+| Hierarchical nested | `Synd` | `Synd` | No | No | `eos` |
+
+**Observed:** Within each representation, the model produced the same answer for
+the two different records, despite their different expected nationalities. Only
+the validation tabular answer matched. Outputs differed across representations,
+but none of the inspected train answers was correct.
+
+**Interpretation:** The one validation match is consistent with repeatedly emitting
+`Testland C` for these tabular prompts. It is not sufficient evidence of reading
+the nationality value. These eight observations do not prove that the model ignores
+all input records, always outputs the same nationality, or that any representation
+is better. Representation also changes prompt content, length and answer position;
+this inspection does not isolate those effects.
+
+**Proposed next step, not yet performed:** Keep the same trained checkpoint and
+tabular validation query. Change only the nationality cell in its record to
+`Testland A`, `Testland B`, and `Testland C`, then compare generated answers and
+stop reasons. The expected answer must follow the changed cell. This controlled
+input-change diagnostic tests whether that output responds to the relevant value;
+even success would be local evidence, not general reading competence.
+
+**Activity-log note:** Inspected all eight nationality predictions from the
+1,000-update run. Found identical train/validation outputs within each format,
+so the single correct validation answer does not yet demonstrate reliable
+information extraction. Recorded the evidence and planned a controlled input-change
+test before further training.
+
 ## Notes on reporting and preservation
 
 - Existing `summary.json` files still contain an old limitation sentence referring
