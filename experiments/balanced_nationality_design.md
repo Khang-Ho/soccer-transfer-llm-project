@@ -1,6 +1,7 @@
 # Balanced nationality-reading diagnostic
 
-Designed November 4, 2026. Status: design only; no data generation or training yet.
+Designed November 4, 2026. Status: preparation code written; user execution and
+result inspection pending. No generated-data or training result is claimed yet.
 
 ## Question and scope
 
@@ -105,3 +106,48 @@ records, distractors and more fields would require later experiments.
 
 No experiments are executed automatically as part of step 1. Each completed
 step is committed on main; pushing remains a separate action.
+
+## Preparation implementation — awaiting user execution
+
+Added `src/modeling/prepare_balanced_nationality.py` and focused tests in
+`tests/test_balanced_nationality.py`. The code and commands below have not yet
+been execution-tested for this step. The user will run them and report results.
+
+From the project root, run the focused tests first:
+
+```powershell
+.venv\Scripts\python.exe -m unittest discover -s tests -p test_balanced_nationality.py -v
+```
+
+If the tests pass, prepare the files:
+
+```powershell
+.venv\Scripts\python.exe -m src.modeling.prepare_balanced_nationality
+```
+
+Expected counts (not measured until executed): train 12 identities, 36 examples,
+12 answers per nationality; validation 6 identities, 18 examples, 6 per nationality.
+The output will be `data/balanced_nationality/train.jsonl`, `validation.jsonl`,
+`manifest.json`, and `preview.txt`. Original datasets are not rewritten.
+
+Then verify the saved files without rewriting them:
+
+```powershell
+.venv\Scripts\python.exe -m src.modeling.prepare_balanced_nationality --check-only
+```
+
+The script checks ID exclusion against the real and original synthetic records,
+split separation, canonical prompts, one A/B/C variant per group, equal within-group
+input lengths, tokenizer round trips and the context limit. The check-only command
+also verifies saved output hashes and source/tokenizer hashes. Existing output
+directories are refused during generation; use check-only to inspect a prior run
+or a fresh `--out` path to prepare another dataset.
+
+Save screenshots of test results and preparation/check summaries, including counts
+and the PASS line. Inspect `preview.txt`: the three prompts should have identical
+ID/date/query and differ only in the nationality cell; expected answers appear
+separately below each prompt. These are examples for inspection, not model outputs.
+Preserve the output folder because `data/` is ignored by Git.
+
+After successful execution, record this as data preparation and validation only.
+Do not report model accuracy; no training or generation happens in these commands.
