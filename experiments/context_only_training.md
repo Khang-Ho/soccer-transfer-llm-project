@@ -210,6 +210,72 @@ changing only one nationality cell. The model answered `Testland C` for all thre
 values, suggesting the previously correct answer did not reflect reliable reading
 of that cell. Saved reproducible code, raw evidence and the limited conclusion.
 
+## Follow-up 3 — nationality distribution audit (November 4, 2026)
+
+**Question:** Is the synthetic task data balanced across nationalities, and how
+representative are the previously scored nationality questions?
+
+**Method:** Counted unique source players, then context examples whose target is
+nationality, separately for train and validation. Checked answer labels against
+source records and input hashes against run 2's saved configuration. Inspected
+the nationality subset of the saved predictions. No training or inference.
+
+| Nationality | Train players (n=8) | Train nationality context examples (n=32) | Validation players (n=2) | Validation nationality context examples (n=8) |
+| --- | --- | --- | --- | --- |
+| Testland A | 1 (12.5%) | 4 (12.5%) | 0 | 0 |
+| Testland B | 3 (37.5%) | 12 (37.5%) | 1 (50%) | 4 (50%) |
+| Testland C | 4 (50%) | 16 (50%) | 1 (50%) | 4 (50%) |
+
+There are 320 total context train examples and 80 validation examples across all
+ten fields; only 32 and 8 respectively ask about nationality. Four formats repeat
+each player; they do not increase the number of independent players. These counts
+describe the available dataset, not exact example frequency in the shuffled
+1,000-update training trajectory.
+
+**Observed:** C is the most frequent nationality in train. A is underrepresented
+and absent from validation. The saved per-field diagnostic selects the first
+player per format: all four train nationality questions expect B, while all four
+validation nationality questions expect C. Thus, the nationality diagnostic does
+not cover every available player or every nationality.
+
+**Constant-answer reference:** A hypothetical system that always returns C and
+EOS would score 16/32 on all train nationality context examples and 4/8 on all
+validation nationality context examples. On the previously saved diagnostic
+subset, it would score 0/4 train and 4/4 validation. These are calculated label
+frequency references, not new measured model results. The actual model scored
+0/4 train and 1/4 validation in the saved nationality subset; its output varies
+with representation. The overall 0/40 and 1/40 results across ten fields remain
+unchanged.
+
+**Interpretation:** Data imbalance makes a frequent-answer strategy plausible,
+and the diagnostic selection can reward it. However, frequencies alone do not
+prove that imbalance caused this model's output. Together with the cell-edit test,
+these findings argue against interpreting the single validation match as reliable
+extraction. Do not infer a format ranking from these few related prompts.
+
+**Proposed next step, not yet performed:** Design a separate, balanced one-field
+context-reading diagnostic, covering A/B/C in train and validation and scoring all
+held-out prompts. Include label-frequency reference scores and controlled cell
+edits. Freeze the existing data and runs as history; define the new task before
+training. Improving performance on that simpler task would not itself establish
+the full ten-field task or superiority of a representation.
+
+**Reproduction:**
+
+```powershell
+.venv\Scripts\python.exe -m src.modeling.audit_nationality_distribution
+```
+
+Use a new `--out` path to repeat the audit without replacing prior evidence.
+Full counts, per-format counts, source hashes and the saved nationality predictions
+are in `experiments/results/nationality_distribution_run2.json`.
+
+**Activity-log note:** Audited nationality balance in the synthetic data and
+coverage of the saved evaluation subset. C accounts for 50% of training players,
+while the scored validation nationality questions all expect C. Documented why
+frequent-answer baselines and broader, balanced diagnostics are needed before
+claiming information extraction. No further training was performed.
+
 ## Notes on reporting and preservation
 
 - Existing `summary.json` files still contain an old limitation sentence referring

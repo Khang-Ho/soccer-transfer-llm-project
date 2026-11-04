@@ -1,0 +1,309 @@
+{
+  "method": "Counts of source players, context nationality targets and saved diagnostic prompts.",
+  "input_hashes": {
+    "data\\synthetic\\train.jsonl": "329dc4594de0772d50e497d886288c304015e7fb9c29bb7f37b731cf971275c4",
+    "data\\synthetic\\train_records.jsonl": "e51efd74c3ce8cd90aade76058b0991073c9cc64eafad2e7a08e14dc3147a55b",
+    "data\\synthetic\\validation.jsonl": "810e49f1a7583e145f5b0c4d0551a1fd70a6171202ee6967faa043d1317de7cc",
+    "data\\synthetic\\validation_records.jsonl": "b8e54d85ba97ae3e4d42c4fd4a51ad40c33652202b52d3ad4b6ea19b615b8e7d",
+    "checkpoints\\context_only_run2\\config.json": "1d65c54a11ea1aa3ebc169c8ef7269b7f7b4246a3df774297563e5535bc08465",
+    "checkpoints\\context_only_run2\\predictions.jsonl": "7707899f2ceafdc817e0829bdeba1aa487724196cf93643aba4461a02b91443a"
+  },
+  "source_examples_match_training_run": true,
+  "splits": {
+    "train": {
+      "unique_players": {
+        "total": 8,
+        "counts": {
+          "Testland A": 1,
+          "Testland B": 3,
+          "Testland C": 4
+        },
+        "percentages": {
+          "Testland A": 12.5,
+          "Testland B": 37.5,
+          "Testland C": 50.0
+        }
+      },
+      "all_context_examples": 320,
+      "nationality_context_answers": {
+        "total": 32,
+        "counts": {
+          "Testland A": 4,
+          "Testland B": 12,
+          "Testland C": 16
+        },
+        "percentages": {
+          "Testland A": 12.5,
+          "Testland B": 37.5,
+          "Testland C": 50.0
+        }
+      },
+      "nationality_answers_by_structure": {
+        "flat": {
+          "total": 8,
+          "counts": {
+            "Testland A": 1,
+            "Testland B": 3,
+            "Testland C": 4
+          },
+          "percentages": {
+            "Testland A": 12.5,
+            "Testland B": 37.5,
+            "Testland C": 50.0
+          }
+        },
+        "hier_nested": {
+          "total": 8,
+          "counts": {
+            "Testland A": 1,
+            "Testland B": 3,
+            "Testland C": 4
+          },
+          "percentages": {
+            "Testland A": 12.5,
+            "Testland B": 37.5,
+            "Testland C": 50.0
+          }
+        },
+        "key_value": {
+          "total": 8,
+          "counts": {
+            "Testland A": 1,
+            "Testland B": 3,
+            "Testland C": 4
+          },
+          "percentages": {
+            "Testland A": 12.5,
+            "Testland B": 37.5,
+            "Testland C": 50.0
+          }
+        },
+        "tabular": {
+          "total": 8,
+          "counts": {
+            "Testland A": 1,
+            "Testland B": 3,
+            "Testland C": 4
+          },
+          "percentages": {
+            "Testland A": 12.5,
+            "Testland B": 37.5,
+            "Testland C": 50.0
+          }
+        }
+      },
+      "saved_nationality_diagnostic": {
+        "expected": {
+          "total": 4,
+          "counts": {
+            "Testland A": 0,
+            "Testland B": 4,
+            "Testland C": 0
+          },
+          "percentages": {
+            "Testland A": 0.0,
+            "Testland B": 100.0,
+            "Testland C": 0.0
+          }
+        },
+        "unique_players": [
+          900000007
+        ],
+        "correct": 0,
+        "total": 4,
+        "predictions": [
+          {
+            "player_id": 900000007,
+            "structure": "tabular",
+            "answer": "Testland B",
+            "prediction": "Testland C",
+            "stop_reason": "eos",
+            "correct": false
+          },
+          {
+            "player_id": 900000007,
+            "structure": "key_value",
+            "answer": "Testland B",
+            "prediction": "Syntlub Club Club Club Club Club Club Club Cetic",
+            "stop_reason": "max_new_tokens",
+            "correct": false
+          },
+          {
+            "player_id": 900000007,
+            "structure": "flat",
+            "answer": "Testland B",
+            "prediction": "1",
+            "stop_reason": "eos",
+            "correct": false
+          },
+          {
+            "player_id": 900000007,
+            "structure": "hier_nested",
+            "answer": "Testland B",
+            "prediction": "Synd",
+            "stop_reason": "eos",
+            "correct": false
+          }
+        ]
+      },
+      "constant_Testland_C_baseline": {
+        "all_nationality_context": {
+          "correct": 16,
+          "total": 32
+        },
+        "saved_nationality_diagnostic": {
+          "correct": 0,
+          "total": 4
+        }
+      }
+    },
+    "validation": {
+      "unique_players": {
+        "total": 2,
+        "counts": {
+          "Testland A": 0,
+          "Testland B": 1,
+          "Testland C": 1
+        },
+        "percentages": {
+          "Testland A": 0.0,
+          "Testland B": 50.0,
+          "Testland C": 50.0
+        }
+      },
+      "all_context_examples": 80,
+      "nationality_context_answers": {
+        "total": 8,
+        "counts": {
+          "Testland A": 0,
+          "Testland B": 4,
+          "Testland C": 4
+        },
+        "percentages": {
+          "Testland A": 0.0,
+          "Testland B": 50.0,
+          "Testland C": 50.0
+        }
+      },
+      "nationality_answers_by_structure": {
+        "flat": {
+          "total": 2,
+          "counts": {
+            "Testland A": 0,
+            "Testland B": 1,
+            "Testland C": 1
+          },
+          "percentages": {
+            "Testland A": 0.0,
+            "Testland B": 50.0,
+            "Testland C": 50.0
+          }
+        },
+        "hier_nested": {
+          "total": 2,
+          "counts": {
+            "Testland A": 0,
+            "Testland B": 1,
+            "Testland C": 1
+          },
+          "percentages": {
+            "Testland A": 0.0,
+            "Testland B": 50.0,
+            "Testland C": 50.0
+          }
+        },
+        "key_value": {
+          "total": 2,
+          "counts": {
+            "Testland A": 0,
+            "Testland B": 1,
+            "Testland C": 1
+          },
+          "percentages": {
+            "Testland A": 0.0,
+            "Testland B": 50.0,
+            "Testland C": 50.0
+          }
+        },
+        "tabular": {
+          "total": 2,
+          "counts": {
+            "Testland A": 0,
+            "Testland B": 1,
+            "Testland C": 1
+          },
+          "percentages": {
+            "Testland A": 0.0,
+            "Testland B": 50.0,
+            "Testland C": 50.0
+          }
+        }
+      },
+      "saved_nationality_diagnostic": {
+        "expected": {
+          "total": 4,
+          "counts": {
+            "Testland A": 0,
+            "Testland B": 0,
+            "Testland C": 4
+          },
+          "percentages": {
+            "Testland A": 0.0,
+            "Testland B": 0.0,
+            "Testland C": 100.0
+          }
+        },
+        "unique_players": [
+          900000000
+        ],
+        "correct": 1,
+        "total": 4,
+        "predictions": [
+          {
+            "player_id": 900000000,
+            "structure": "tabular",
+            "answer": "Testland C",
+            "prediction": "Testland C",
+            "stop_reason": "eos",
+            "correct": true
+          },
+          {
+            "player_id": 900000000,
+            "structure": "key_value",
+            "answer": "Testland C",
+            "prediction": "Syntlub Club Club Club Club Club Club Club Cetic",
+            "stop_reason": "max_new_tokens",
+            "correct": false
+          },
+          {
+            "player_id": 900000000,
+            "structure": "flat",
+            "answer": "Testland C",
+            "prediction": "1",
+            "stop_reason": "eos",
+            "correct": false
+          },
+          {
+            "player_id": 900000000,
+            "structure": "hier_nested",
+            "answer": "Testland C",
+            "prediction": "Synd",
+            "stop_reason": "eos",
+            "correct": false
+          }
+        ]
+      },
+      "constant_Testland_C_baseline": {
+        "all_nationality_context": {
+          "correct": 4,
+          "total": 8
+        },
+        "saved_nationality_diagnostic": {
+          "correct": 4,
+          "total": 4
+        }
+      }
+    }
+  },
+  "limitations": "Counts describe available examples, not exact exposure during the shuffled 1000 updates. Repeated formats are not independent players. A majority label alone does not establish why the model emitted it. No retraining or inference."
+}
