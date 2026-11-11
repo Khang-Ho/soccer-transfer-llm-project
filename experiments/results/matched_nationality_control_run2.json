@@ -1,0 +1,1652 @@
+{
+  "run": "D:\\COMP 560\\soccer-transfer-llm-project\\checkpoints\\balanced_nationality_run2",
+  "prior_comparison": "D:\\COMP 560\\soccer-transfer-llm-project\\experiments\\results\\expanded_nationality_table_run2.json",
+  "prior_comparison_sha256": "c8f92b9f4c4962918b24e7a6111086eaebe1d1410581546348a9c23c02667235",
+  "source_sha256": {
+    "config.json": "fd90291177f2c9e09a84d11fa4ce56ef2c34c5b516b838a444ee8c1436df0872",
+    "model.pth": "c28b8dc58d89503da19daca7719c23d0d5da07d9195c8963a3f2e098cab3211e",
+    "tokenizer.json": "4d02481de67962676a5e9f10766520e4fcb5e8877695a1750c66c9b10d3a2be7",
+    "train_examples.jsonl": "9f5818ccaa9b81fb60fbb4bbab694ef43b4b2fd84a07e7187c5d8d6a0cf9fa9c",
+    "validation_examples.jsonl": "709896644b051db8470009f70fba11326fb8cafa758dea86327122325364efdd",
+    "predictions_after.jsonl": "37a762365e950f4e9a3d1366a9ea7207485359b0e649cc7fe498286a4c89c2ef"
+  },
+  "device": "cpu",
+  "torch_version": "2.14.1+cpu",
+  "decoding": {
+    "method": "greedy",
+    "max_new_tokens": 48,
+    "requires_eos": true
+  },
+  "control": "Letters in the extra headers and values become x; digits become 0. Spaces and punctuation stay fixed.",
+  "matched_positions_verified": true,
+  "saved_original_and_expanded_outputs_reproduced": true,
+  "input_tokens": {
+    "original": {
+      "min": 162,
+      "max": 162
+    },
+    "expanded": {
+      "min": 231,
+      "max": 231
+    },
+    "control": {
+      "min": 231,
+      "max": 231
+    }
+  },
+  "scores": {
+    "original": {
+      "exact_match": {
+        "correct": 18,
+        "total": 18,
+        "accuracy_percent": 100.0
+      },
+      "by_class": {
+        "Testland A": {
+          "correct": 6,
+          "total": 6,
+          "accuracy_percent": 100.0
+        },
+        "Testland B": {
+          "correct": 6,
+          "total": 6,
+          "accuracy_percent": 100.0
+        },
+        "Testland C": {
+          "correct": 6,
+          "total": 6,
+          "accuracy_percent": 100.0
+        }
+      },
+      "complete_triplets": {
+        "correct": 6,
+        "total": 6
+      },
+      "stop_reasons": {
+        "eos": 18
+      },
+      "always_C_reference": {
+        "correct": 6,
+        "total": 18,
+        "accuracy_percent": 33.333333333333336,
+        "complete_triplets": 0
+      }
+    },
+    "expanded": {
+      "exact_match": {
+        "correct": 0,
+        "total": 18,
+        "accuracy_percent": 0.0
+      },
+      "by_class": {
+        "Testland A": {
+          "correct": 0,
+          "total": 6,
+          "accuracy_percent": 0.0
+        },
+        "Testland B": {
+          "correct": 0,
+          "total": 6,
+          "accuracy_percent": 0.0
+        },
+        "Testland C": {
+          "correct": 0,
+          "total": 6,
+          "accuracy_percent": 0.0
+        }
+      },
+      "complete_triplets": {
+        "correct": 0,
+        "total": 6
+      },
+      "stop_reasons": {
+        "eos": 18
+      },
+      "always_C_reference": {
+        "correct": 6,
+        "total": 18,
+        "accuracy_percent": 33.333333333333336,
+        "complete_triplets": 0
+      }
+    },
+    "control": {
+      "exact_match": {
+        "correct": 0,
+        "total": 18,
+        "accuracy_percent": 0.0
+      },
+      "by_class": {
+        "Testland A": {
+          "correct": 0,
+          "total": 6,
+          "accuracy_percent": 0.0
+        },
+        "Testland B": {
+          "correct": 0,
+          "total": 6,
+          "accuracy_percent": 0.0
+        },
+        "Testland C": {
+          "correct": 0,
+          "total": 6,
+          "accuracy_percent": 0.0
+        }
+      },
+      "complete_triplets": {
+        "correct": 0,
+        "total": 6
+      },
+      "stop_reasons": {
+        "eos": 18
+      },
+      "always_C_reference": {
+        "correct": 6,
+        "total": 18,
+        "accuracy_percent": 33.333333333333336,
+        "complete_triplets": 0
+      }
+    }
+  },
+  "expanded_to_control": {
+    "wrong_to_correct": 0,
+    "correct_to_wrong": 0,
+    "changed_output": 3
+  },
+  "control_output_counts": {
+    "TestlatlB": 18
+  },
+  "paired_predictions": [
+    {
+      "original": {
+        "example_id": "validation_910000000_C",
+        "group_id": "player_910000000",
+        "split": "validation",
+        "player_id": 910000000,
+        "transfer_date": "2020-01-01",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000000,2020-01-01,Testland C\n\nplayer_id=910000000|transfer_date=2020-01-01|field=country_of_citizenship|answer=",
+        "answer": "Testland C",
+        "prediction": "Testland C",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          87,
+          77,
+          9,
+          44,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": true
+      },
+      "expanded": {
+        "example_id": "validation_910000000_C",
+        "group_id": "player_910000000",
+        "split": "validation",
+        "player_id": 910000000,
+        "transfer_date": "2020-01-01",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,Height (cm),From Club,To Club\n910000000,2020-01-01,Testland C,170,Synthetic Club 1,Synthetic Club 11\n\nplayer_id=910000000|transfer_date=2020-01-01|field=country_of_citizenship|answer=",
+        "answer": "Testland C",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      },
+      "control": {
+        "example_id": "validation_910000000_C",
+        "group_id": "player_910000000",
+        "split": "validation",
+        "player_id": 910000000,
+        "transfer_date": "2020-01-01",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,xxxxxx (xx),xxxx xxxx,xx xxxx\n910000000,2020-01-01,Testland C,000,xxxxxxxxx xxxx 0,xxxxxxxxx xxxx 00\n\nplayer_id=910000000|transfer_date=2020-01-01|field=country_of_citizenship|answer=",
+        "answer": "Testland C",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      }
+    },
+    {
+      "original": {
+        "example_id": "validation_910000003_C",
+        "group_id": "player_910000003",
+        "split": "validation",
+        "player_id": 910000003,
+        "transfer_date": "2020-01-04",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000003,2020-01-04,Testland C\n\nplayer_id=910000003|transfer_date=2020-01-04|field=country_of_citizenship|answer=",
+        "answer": "Testland C",
+        "prediction": "Testland C",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          87,
+          77,
+          9,
+          44,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": true
+      },
+      "expanded": {
+        "example_id": "validation_910000003_C",
+        "group_id": "player_910000003",
+        "split": "validation",
+        "player_id": 910000003,
+        "transfer_date": "2020-01-04",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,Height (cm),From Club,To Club\n910000003,2020-01-04,Testland C,172,Synthetic Club 3,Synthetic Club 13\n\nplayer_id=910000003|transfer_date=2020-01-04|field=country_of_citizenship|answer=",
+        "answer": "Testland C",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      },
+      "control": {
+        "example_id": "validation_910000003_C",
+        "group_id": "player_910000003",
+        "split": "validation",
+        "player_id": 910000003,
+        "transfer_date": "2020-01-04",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,xxxxxx (xx),xxxx xxxx,xx xxxx\n910000003,2020-01-04,Testland C,000,xxxxxxxxx xxxx 0,xxxxxxxxx xxxx 00\n\nplayer_id=910000003|transfer_date=2020-01-04|field=country_of_citizenship|answer=",
+        "answer": "Testland C",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      }
+    },
+    {
+      "original": {
+        "example_id": "validation_910000014_C",
+        "group_id": "player_910000014",
+        "split": "validation",
+        "player_id": 910000014,
+        "transfer_date": "2020-01-15",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000014,2020-01-15,Testland C\n\nplayer_id=910000014|transfer_date=2020-01-15|field=country_of_citizenship|answer=",
+        "answer": "Testland C",
+        "prediction": "Testland C",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          87,
+          77,
+          9,
+          44,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": true
+      },
+      "expanded": {
+        "example_id": "validation_910000014_C",
+        "group_id": "player_910000014",
+        "split": "validation",
+        "player_id": 910000014,
+        "transfer_date": "2020-01-15",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,Height (cm),From Club,To Club\n910000014,2020-01-15,Testland C,174,Synthetic Club 5,Synthetic Club 15\n\nplayer_id=910000014|transfer_date=2020-01-15|field=country_of_citizenship|answer=",
+        "answer": "Testland C",
+        "prediction": "Te",
+        "generated_token_ids": [
+          61,
+          78,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      },
+      "control": {
+        "example_id": "validation_910000014_C",
+        "group_id": "player_910000014",
+        "split": "validation",
+        "player_id": 910000014,
+        "transfer_date": "2020-01-15",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,xxxxxx (xx),xxxx xxxx,xx xxxx\n910000014,2020-01-15,Testland C,000,xxxxxxxxx xxxx 0,xxxxxxxxx xxxx 00\n\nplayer_id=910000014|transfer_date=2020-01-15|field=country_of_citizenship|answer=",
+        "answer": "Testland C",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      }
+    },
+    {
+      "original": {
+        "example_id": "validation_910000017_C",
+        "group_id": "player_910000017",
+        "split": "validation",
+        "player_id": 910000017,
+        "transfer_date": "2020-01-18",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000017,2020-01-18,Testland C\n\nplayer_id=910000017|transfer_date=2020-01-18|field=country_of_citizenship|answer=",
+        "answer": "Testland C",
+        "prediction": "Testland C",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          87,
+          77,
+          9,
+          44,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": true
+      },
+      "expanded": {
+        "example_id": "validation_910000017_C",
+        "group_id": "player_910000017",
+        "split": "validation",
+        "player_id": 910000017,
+        "transfer_date": "2020-01-18",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,Height (cm),From Club,To Club\n910000017,2020-01-18,Testland C,175,Synthetic Club 6,Synthetic Club 16\n\nplayer_id=910000017|transfer_date=2020-01-18|field=country_of_citizenship|answer=",
+        "answer": "Testland C",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      },
+      "control": {
+        "example_id": "validation_910000017_C",
+        "group_id": "player_910000017",
+        "split": "validation",
+        "player_id": 910000017,
+        "transfer_date": "2020-01-18",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,xxxxxx (xx),xxxx xxxx,xx xxxx\n910000017,2020-01-18,Testland C,000,xxxxxxxxx xxxx 0,xxxxxxxxx xxxx 00\n\nplayer_id=910000017|transfer_date=2020-01-18|field=country_of_citizenship|answer=",
+        "answer": "Testland C",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      }
+    },
+    {
+      "original": {
+        "example_id": "validation_910000017_B",
+        "group_id": "player_910000017",
+        "split": "validation",
+        "player_id": 910000017,
+        "transfer_date": "2020-01-18",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000017,2020-01-18,Testland B\n\nplayer_id=910000017|transfer_date=2020-01-18|field=country_of_citizenship|answer=",
+        "answer": "Testland B",
+        "prediction": "Testland B",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          87,
+          77,
+          9,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": true
+      },
+      "expanded": {
+        "example_id": "validation_910000017_B",
+        "group_id": "player_910000017",
+        "split": "validation",
+        "player_id": 910000017,
+        "transfer_date": "2020-01-18",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,Height (cm),From Club,To Club\n910000017,2020-01-18,Testland B,175,Synthetic Club 6,Synthetic Club 16\n\nplayer_id=910000017|transfer_date=2020-01-18|field=country_of_citizenship|answer=",
+        "answer": "Testland B",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      },
+      "control": {
+        "example_id": "validation_910000017_B",
+        "group_id": "player_910000017",
+        "split": "validation",
+        "player_id": 910000017,
+        "transfer_date": "2020-01-18",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,xxxxxx (xx),xxxx xxxx,xx xxxx\n910000017,2020-01-18,Testland B,000,xxxxxxxxx xxxx 0,xxxxxxxxx xxxx 00\n\nplayer_id=910000017|transfer_date=2020-01-18|field=country_of_citizenship|answer=",
+        "answer": "Testland B",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      }
+    },
+    {
+      "original": {
+        "example_id": "validation_910000008_A",
+        "group_id": "player_910000008",
+        "split": "validation",
+        "player_id": 910000008,
+        "transfer_date": "2020-01-09",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000008,2020-01-09,Testland A\n\nplayer_id=910000008|transfer_date=2020-01-09|field=country_of_citizenship|answer=",
+        "answer": "Testland A",
+        "prediction": "Testland A",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          87,
+          77,
+          9,
+          42,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": true
+      },
+      "expanded": {
+        "example_id": "validation_910000008_A",
+        "group_id": "player_910000008",
+        "split": "validation",
+        "player_id": 910000008,
+        "transfer_date": "2020-01-09",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,Height (cm),From Club,To Club\n910000008,2020-01-09,Testland A,173,Synthetic Club 4,Synthetic Club 14\n\nplayer_id=910000008|transfer_date=2020-01-09|field=country_of_citizenship|answer=",
+        "answer": "Testland A",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      },
+      "control": {
+        "example_id": "validation_910000008_A",
+        "group_id": "player_910000008",
+        "split": "validation",
+        "player_id": 910000008,
+        "transfer_date": "2020-01-09",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,xxxxxx (xx),xxxx xxxx,xx xxxx\n910000008,2020-01-09,Testland A,000,xxxxxxxxx xxxx 0,xxxxxxxxx xxxx 00\n\nplayer_id=910000008|transfer_date=2020-01-09|field=country_of_citizenship|answer=",
+        "answer": "Testland A",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      }
+    },
+    {
+      "original": {
+        "example_id": "validation_910000003_A",
+        "group_id": "player_910000003",
+        "split": "validation",
+        "player_id": 910000003,
+        "transfer_date": "2020-01-04",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000003,2020-01-04,Testland A\n\nplayer_id=910000003|transfer_date=2020-01-04|field=country_of_citizenship|answer=",
+        "answer": "Testland A",
+        "prediction": "Testland A",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          87,
+          77,
+          9,
+          42,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": true
+      },
+      "expanded": {
+        "example_id": "validation_910000003_A",
+        "group_id": "player_910000003",
+        "split": "validation",
+        "player_id": 910000003,
+        "transfer_date": "2020-01-04",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,Height (cm),From Club,To Club\n910000003,2020-01-04,Testland A,172,Synthetic Club 3,Synthetic Club 13\n\nplayer_id=910000003|transfer_date=2020-01-04|field=country_of_citizenship|answer=",
+        "answer": "Testland A",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      },
+      "control": {
+        "example_id": "validation_910000003_A",
+        "group_id": "player_910000003",
+        "split": "validation",
+        "player_id": 910000003,
+        "transfer_date": "2020-01-04",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,xxxxxx (xx),xxxx xxxx,xx xxxx\n910000003,2020-01-04,Testland A,000,xxxxxxxxx xxxx 0,xxxxxxxxx xxxx 00\n\nplayer_id=910000003|transfer_date=2020-01-04|field=country_of_citizenship|answer=",
+        "answer": "Testland A",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      }
+    },
+    {
+      "original": {
+        "example_id": "validation_910000003_B",
+        "group_id": "player_910000003",
+        "split": "validation",
+        "player_id": 910000003,
+        "transfer_date": "2020-01-04",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000003,2020-01-04,Testland B\n\nplayer_id=910000003|transfer_date=2020-01-04|field=country_of_citizenship|answer=",
+        "answer": "Testland B",
+        "prediction": "Testland B",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          87,
+          77,
+          9,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": true
+      },
+      "expanded": {
+        "example_id": "validation_910000003_B",
+        "group_id": "player_910000003",
+        "split": "validation",
+        "player_id": 910000003,
+        "transfer_date": "2020-01-04",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,Height (cm),From Club,To Club\n910000003,2020-01-04,Testland B,172,Synthetic Club 3,Synthetic Club 13\n\nplayer_id=910000003|transfer_date=2020-01-04|field=country_of_citizenship|answer=",
+        "answer": "Testland B",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      },
+      "control": {
+        "example_id": "validation_910000003_B",
+        "group_id": "player_910000003",
+        "split": "validation",
+        "player_id": 910000003,
+        "transfer_date": "2020-01-04",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,xxxxxx (xx),xxxx xxxx,xx xxxx\n910000003,2020-01-04,Testland B,000,xxxxxxxxx xxxx 0,xxxxxxxxx xxxx 00\n\nplayer_id=910000003|transfer_date=2020-01-04|field=country_of_citizenship|answer=",
+        "answer": "Testland B",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      }
+    },
+    {
+      "original": {
+        "example_id": "validation_910000000_B",
+        "group_id": "player_910000000",
+        "split": "validation",
+        "player_id": 910000000,
+        "transfer_date": "2020-01-01",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000000,2020-01-01,Testland B\n\nplayer_id=910000000|transfer_date=2020-01-01|field=country_of_citizenship|answer=",
+        "answer": "Testland B",
+        "prediction": "Testland B",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          87,
+          77,
+          9,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": true
+      },
+      "expanded": {
+        "example_id": "validation_910000000_B",
+        "group_id": "player_910000000",
+        "split": "validation",
+        "player_id": 910000000,
+        "transfer_date": "2020-01-01",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,Height (cm),From Club,To Club\n910000000,2020-01-01,Testland B,170,Synthetic Club 1,Synthetic Club 11\n\nplayer_id=910000000|transfer_date=2020-01-01|field=country_of_citizenship|answer=",
+        "answer": "Testland B",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      },
+      "control": {
+        "example_id": "validation_910000000_B",
+        "group_id": "player_910000000",
+        "split": "validation",
+        "player_id": 910000000,
+        "transfer_date": "2020-01-01",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,xxxxxx (xx),xxxx xxxx,xx xxxx\n910000000,2020-01-01,Testland B,000,xxxxxxxxx xxxx 0,xxxxxxxxx xxxx 00\n\nplayer_id=910000000|transfer_date=2020-01-01|field=country_of_citizenship|answer=",
+        "answer": "Testland B",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      }
+    },
+    {
+      "original": {
+        "example_id": "validation_910000000_A",
+        "group_id": "player_910000000",
+        "split": "validation",
+        "player_id": 910000000,
+        "transfer_date": "2020-01-01",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000000,2020-01-01,Testland A\n\nplayer_id=910000000|transfer_date=2020-01-01|field=country_of_citizenship|answer=",
+        "answer": "Testland A",
+        "prediction": "Testland A",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          87,
+          77,
+          9,
+          42,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": true
+      },
+      "expanded": {
+        "example_id": "validation_910000000_A",
+        "group_id": "player_910000000",
+        "split": "validation",
+        "player_id": 910000000,
+        "transfer_date": "2020-01-01",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,Height (cm),From Club,To Club\n910000000,2020-01-01,Testland A,170,Synthetic Club 1,Synthetic Club 11\n\nplayer_id=910000000|transfer_date=2020-01-01|field=country_of_citizenship|answer=",
+        "answer": "Testland A",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      },
+      "control": {
+        "example_id": "validation_910000000_A",
+        "group_id": "player_910000000",
+        "split": "validation",
+        "player_id": 910000000,
+        "transfer_date": "2020-01-01",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,xxxxxx (xx),xxxx xxxx,xx xxxx\n910000000,2020-01-01,Testland A,000,xxxxxxxxx xxxx 0,xxxxxxxxx xxxx 00\n\nplayer_id=910000000|transfer_date=2020-01-01|field=country_of_citizenship|answer=",
+        "answer": "Testland A",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      }
+    },
+    {
+      "original": {
+        "example_id": "validation_910000002_B",
+        "group_id": "player_910000002",
+        "split": "validation",
+        "player_id": 910000002,
+        "transfer_date": "2020-01-03",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000002,2020-01-03,Testland B\n\nplayer_id=910000002|transfer_date=2020-01-03|field=country_of_citizenship|answer=",
+        "answer": "Testland B",
+        "prediction": "Testland B",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          87,
+          77,
+          9,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": true
+      },
+      "expanded": {
+        "example_id": "validation_910000002_B",
+        "group_id": "player_910000002",
+        "split": "validation",
+        "player_id": 910000002,
+        "transfer_date": "2020-01-03",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,Height (cm),From Club,To Club\n910000002,2020-01-03,Testland B,171,Synthetic Club 2,Synthetic Club 12\n\nplayer_id=910000002|transfer_date=2020-01-03|field=country_of_citizenship|answer=",
+        "answer": "Testland B",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      },
+      "control": {
+        "example_id": "validation_910000002_B",
+        "group_id": "player_910000002",
+        "split": "validation",
+        "player_id": 910000002,
+        "transfer_date": "2020-01-03",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,xxxxxx (xx),xxxx xxxx,xx xxxx\n910000002,2020-01-03,Testland B,000,xxxxxxxxx xxxx 0,xxxxxxxxx xxxx 00\n\nplayer_id=910000002|transfer_date=2020-01-03|field=country_of_citizenship|answer=",
+        "answer": "Testland B",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      }
+    },
+    {
+      "original": {
+        "example_id": "validation_910000014_B",
+        "group_id": "player_910000014",
+        "split": "validation",
+        "player_id": 910000014,
+        "transfer_date": "2020-01-15",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000014,2020-01-15,Testland B\n\nplayer_id=910000014|transfer_date=2020-01-15|field=country_of_citizenship|answer=",
+        "answer": "Testland B",
+        "prediction": "Testland B",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          87,
+          77,
+          9,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": true
+      },
+      "expanded": {
+        "example_id": "validation_910000014_B",
+        "group_id": "player_910000014",
+        "split": "validation",
+        "player_id": 910000014,
+        "transfer_date": "2020-01-15",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,Height (cm),From Club,To Club\n910000014,2020-01-15,Testland B,174,Synthetic Club 5,Synthetic Club 15\n\nplayer_id=910000014|transfer_date=2020-01-15|field=country_of_citizenship|answer=",
+        "answer": "Testland B",
+        "prediction": "Te",
+        "generated_token_ids": [
+          61,
+          78,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      },
+      "control": {
+        "example_id": "validation_910000014_B",
+        "group_id": "player_910000014",
+        "split": "validation",
+        "player_id": 910000014,
+        "transfer_date": "2020-01-15",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,xxxxxx (xx),xxxx xxxx,xx xxxx\n910000014,2020-01-15,Testland B,000,xxxxxxxxx xxxx 0,xxxxxxxxx xxxx 00\n\nplayer_id=910000014|transfer_date=2020-01-15|field=country_of_citizenship|answer=",
+        "answer": "Testland B",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      }
+    },
+    {
+      "original": {
+        "example_id": "validation_910000014_A",
+        "group_id": "player_910000014",
+        "split": "validation",
+        "player_id": 910000014,
+        "transfer_date": "2020-01-15",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000014,2020-01-15,Testland A\n\nplayer_id=910000014|transfer_date=2020-01-15|field=country_of_citizenship|answer=",
+        "answer": "Testland A",
+        "prediction": "Testland A",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          87,
+          77,
+          9,
+          42,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": true
+      },
+      "expanded": {
+        "example_id": "validation_910000014_A",
+        "group_id": "player_910000014",
+        "split": "validation",
+        "player_id": 910000014,
+        "transfer_date": "2020-01-15",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,Height (cm),From Club,To Club\n910000014,2020-01-15,Testland A,174,Synthetic Club 5,Synthetic Club 15\n\nplayer_id=910000014|transfer_date=2020-01-15|field=country_of_citizenship|answer=",
+        "answer": "Testland A",
+        "prediction": "Te",
+        "generated_token_ids": [
+          61,
+          78,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      },
+      "control": {
+        "example_id": "validation_910000014_A",
+        "group_id": "player_910000014",
+        "split": "validation",
+        "player_id": 910000014,
+        "transfer_date": "2020-01-15",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,xxxxxx (xx),xxxx xxxx,xx xxxx\n910000014,2020-01-15,Testland A,000,xxxxxxxxx xxxx 0,xxxxxxxxx xxxx 00\n\nplayer_id=910000014|transfer_date=2020-01-15|field=country_of_citizenship|answer=",
+        "answer": "Testland A",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      }
+    },
+    {
+      "original": {
+        "example_id": "validation_910000008_B",
+        "group_id": "player_910000008",
+        "split": "validation",
+        "player_id": 910000008,
+        "transfer_date": "2020-01-09",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000008,2020-01-09,Testland B\n\nplayer_id=910000008|transfer_date=2020-01-09|field=country_of_citizenship|answer=",
+        "answer": "Testland B",
+        "prediction": "Testland B",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          87,
+          77,
+          9,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": true
+      },
+      "expanded": {
+        "example_id": "validation_910000008_B",
+        "group_id": "player_910000008",
+        "split": "validation",
+        "player_id": 910000008,
+        "transfer_date": "2020-01-09",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,Height (cm),From Club,To Club\n910000008,2020-01-09,Testland B,173,Synthetic Club 4,Synthetic Club 14\n\nplayer_id=910000008|transfer_date=2020-01-09|field=country_of_citizenship|answer=",
+        "answer": "Testland B",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      },
+      "control": {
+        "example_id": "validation_910000008_B",
+        "group_id": "player_910000008",
+        "split": "validation",
+        "player_id": 910000008,
+        "transfer_date": "2020-01-09",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,xxxxxx (xx),xxxx xxxx,xx xxxx\n910000008,2020-01-09,Testland B,000,xxxxxxxxx xxxx 0,xxxxxxxxx xxxx 00\n\nplayer_id=910000008|transfer_date=2020-01-09|field=country_of_citizenship|answer=",
+        "answer": "Testland B",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      }
+    },
+    {
+      "original": {
+        "example_id": "validation_910000002_A",
+        "group_id": "player_910000002",
+        "split": "validation",
+        "player_id": 910000002,
+        "transfer_date": "2020-01-03",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000002,2020-01-03,Testland A\n\nplayer_id=910000002|transfer_date=2020-01-03|field=country_of_citizenship|answer=",
+        "answer": "Testland A",
+        "prediction": "Testland A",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          87,
+          77,
+          9,
+          42,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": true
+      },
+      "expanded": {
+        "example_id": "validation_910000002_A",
+        "group_id": "player_910000002",
+        "split": "validation",
+        "player_id": 910000002,
+        "transfer_date": "2020-01-03",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,Height (cm),From Club,To Club\n910000002,2020-01-03,Testland A,171,Synthetic Club 2,Synthetic Club 12\n\nplayer_id=910000002|transfer_date=2020-01-03|field=country_of_citizenship|answer=",
+        "answer": "Testland A",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      },
+      "control": {
+        "example_id": "validation_910000002_A",
+        "group_id": "player_910000002",
+        "split": "validation",
+        "player_id": 910000002,
+        "transfer_date": "2020-01-03",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,xxxxxx (xx),xxxx xxxx,xx xxxx\n910000002,2020-01-03,Testland A,000,xxxxxxxxx xxxx 0,xxxxxxxxx xxxx 00\n\nplayer_id=910000002|transfer_date=2020-01-03|field=country_of_citizenship|answer=",
+        "answer": "Testland A",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      }
+    },
+    {
+      "original": {
+        "example_id": "validation_910000002_C",
+        "group_id": "player_910000002",
+        "split": "validation",
+        "player_id": 910000002,
+        "transfer_date": "2020-01-03",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000002,2020-01-03,Testland C\n\nplayer_id=910000002|transfer_date=2020-01-03|field=country_of_citizenship|answer=",
+        "answer": "Testland C",
+        "prediction": "Testland C",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          87,
+          77,
+          9,
+          44,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": true
+      },
+      "expanded": {
+        "example_id": "validation_910000002_C",
+        "group_id": "player_910000002",
+        "split": "validation",
+        "player_id": 910000002,
+        "transfer_date": "2020-01-03",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,Height (cm),From Club,To Club\n910000002,2020-01-03,Testland C,171,Synthetic Club 2,Synthetic Club 12\n\nplayer_id=910000002|transfer_date=2020-01-03|field=country_of_citizenship|answer=",
+        "answer": "Testland C",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      },
+      "control": {
+        "example_id": "validation_910000002_C",
+        "group_id": "player_910000002",
+        "split": "validation",
+        "player_id": 910000002,
+        "transfer_date": "2020-01-03",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,xxxxxx (xx),xxxx xxxx,xx xxxx\n910000002,2020-01-03,Testland C,000,xxxxxxxxx xxxx 0,xxxxxxxxx xxxx 00\n\nplayer_id=910000002|transfer_date=2020-01-03|field=country_of_citizenship|answer=",
+        "answer": "Testland C",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      }
+    },
+    {
+      "original": {
+        "example_id": "validation_910000017_A",
+        "group_id": "player_910000017",
+        "split": "validation",
+        "player_id": 910000017,
+        "transfer_date": "2020-01-18",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000017,2020-01-18,Testland A\n\nplayer_id=910000017|transfer_date=2020-01-18|field=country_of_citizenship|answer=",
+        "answer": "Testland A",
+        "prediction": "Testland A",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          87,
+          77,
+          9,
+          42,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": true
+      },
+      "expanded": {
+        "example_id": "validation_910000017_A",
+        "group_id": "player_910000017",
+        "split": "validation",
+        "player_id": 910000017,
+        "transfer_date": "2020-01-18",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,Height (cm),From Club,To Club\n910000017,2020-01-18,Testland A,175,Synthetic Club 6,Synthetic Club 16\n\nplayer_id=910000017|transfer_date=2020-01-18|field=country_of_citizenship|answer=",
+        "answer": "Testland A",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      },
+      "control": {
+        "example_id": "validation_910000017_A",
+        "group_id": "player_910000017",
+        "split": "validation",
+        "player_id": 910000017,
+        "transfer_date": "2020-01-18",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,xxxxxx (xx),xxxx xxxx,xx xxxx\n910000017,2020-01-18,Testland A,000,xxxxxxxxx xxxx 0,xxxxxxxxx xxxx 00\n\nplayer_id=910000017|transfer_date=2020-01-18|field=country_of_citizenship|answer=",
+        "answer": "Testland A",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      }
+    },
+    {
+      "original": {
+        "example_id": "validation_910000008_C",
+        "group_id": "player_910000008",
+        "split": "validation",
+        "player_id": 910000008,
+        "transfer_date": "2020-01-09",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship\n910000008,2020-01-09,Testland C\n\nplayer_id=910000008|transfer_date=2020-01-09|field=country_of_citizenship|answer=",
+        "answer": "Testland C",
+        "prediction": "Testland C",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          87,
+          77,
+          9,
+          44,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": true
+      },
+      "expanded": {
+        "example_id": "validation_910000008_C",
+        "group_id": "player_910000008",
+        "split": "validation",
+        "player_id": 910000008,
+        "transfer_date": "2020-01-09",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,Height (cm),From Club,To Club\n910000008,2020-01-09,Testland C,173,Synthetic Club 4,Synthetic Club 14\n\nplayer_id=910000008|transfer_date=2020-01-09|field=country_of_citizenship|answer=",
+        "answer": "Testland C",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      },
+      "control": {
+        "example_id": "validation_910000008_C",
+        "group_id": "player_910000008",
+        "split": "validation",
+        "player_id": 910000008,
+        "transfer_date": "2020-01-09",
+        "target_field": "Country of Citizenship",
+        "mode": "context",
+        "structure": "tabular",
+        "prompt": "Player ID,Transfer Date,Country of Citizenship,xxxxxx (xx),xxxx xxxx,xx xxxx\n910000008,2020-01-09,Testland C,000,xxxxxxxxx xxxx 0,xxxxxxxxx xxxx 00\n\nplayer_id=910000008|transfer_date=2020-01-09|field=country_of_citizenship|answer=",
+        "answer": "Testland C",
+        "prediction": "TestlatlB",
+        "generated_token_ids": [
+          61,
+          78,
+          92,
+          93,
+          85,
+          74,
+          93,
+          85,
+          43,
+          2
+        ],
+        "stop_reason": "eos",
+        "correct": false
+      }
+    }
+  ],
+  "limitation": "Tests sensitivity to the exact added strings at fixed positions. Filler is itself an unfamiliar input; failure does not isolate prompt length, position or general layout effects."
+}

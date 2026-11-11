@@ -1,0 +1,1625 @@
+{
+  "method": "Reconstruct training and inference position indices from saved tokens. No model loaded.",
+  "training": {
+    "examples": 36,
+    "updates": 3000,
+    "prompt_tokens": 162,
+    "answer_tokens_including_eos": 11,
+    "forward_input_tokens": 172,
+    "input_positions_zero_based": [
+      0,
+      171
+    ],
+    "answer_prediction_positions_zero_based": [
+      161,
+      171
+    ]
+  },
+  "conditions": {
+    "original": {
+      "examples": 18,
+      "prompt_position_ranges": [
+        [
+          0,
+          161
+        ]
+      ],
+      "outside_training_prompt_counts": {
+        "0": 18
+      },
+      "outside_training_all_forward_counts": {
+        "0": 18
+      },
+      "first_answer_prediction_positions": [
+        161
+      ],
+      "per_example": [
+        {
+          "example_id": "validation_910000000_C",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              161
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 0
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              171
+            ],
+            "total_positions": 172,
+            "outside_training_positions": 0
+          },
+          "generated_tokens": 11,
+          "first_answer_prediction_uses_position": 161
+        },
+        {
+          "example_id": "validation_910000003_C",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              161
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 0
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              171
+            ],
+            "total_positions": 172,
+            "outside_training_positions": 0
+          },
+          "generated_tokens": 11,
+          "first_answer_prediction_uses_position": 161
+        },
+        {
+          "example_id": "validation_910000014_C",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              161
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 0
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              171
+            ],
+            "total_positions": 172,
+            "outside_training_positions": 0
+          },
+          "generated_tokens": 11,
+          "first_answer_prediction_uses_position": 161
+        },
+        {
+          "example_id": "validation_910000017_C",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              161
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 0
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              171
+            ],
+            "total_positions": 172,
+            "outside_training_positions": 0
+          },
+          "generated_tokens": 11,
+          "first_answer_prediction_uses_position": 161
+        },
+        {
+          "example_id": "validation_910000017_B",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              161
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 0
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              171
+            ],
+            "total_positions": 172,
+            "outside_training_positions": 0
+          },
+          "generated_tokens": 11,
+          "first_answer_prediction_uses_position": 161
+        },
+        {
+          "example_id": "validation_910000008_A",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              161
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 0
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              171
+            ],
+            "total_positions": 172,
+            "outside_training_positions": 0
+          },
+          "generated_tokens": 11,
+          "first_answer_prediction_uses_position": 161
+        },
+        {
+          "example_id": "validation_910000003_A",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              161
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 0
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              171
+            ],
+            "total_positions": 172,
+            "outside_training_positions": 0
+          },
+          "generated_tokens": 11,
+          "first_answer_prediction_uses_position": 161
+        },
+        {
+          "example_id": "validation_910000003_B",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              161
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 0
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              171
+            ],
+            "total_positions": 172,
+            "outside_training_positions": 0
+          },
+          "generated_tokens": 11,
+          "first_answer_prediction_uses_position": 161
+        },
+        {
+          "example_id": "validation_910000000_B",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              161
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 0
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              171
+            ],
+            "total_positions": 172,
+            "outside_training_positions": 0
+          },
+          "generated_tokens": 11,
+          "first_answer_prediction_uses_position": 161
+        },
+        {
+          "example_id": "validation_910000000_A",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              161
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 0
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              171
+            ],
+            "total_positions": 172,
+            "outside_training_positions": 0
+          },
+          "generated_tokens": 11,
+          "first_answer_prediction_uses_position": 161
+        },
+        {
+          "example_id": "validation_910000002_B",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              161
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 0
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              171
+            ],
+            "total_positions": 172,
+            "outside_training_positions": 0
+          },
+          "generated_tokens": 11,
+          "first_answer_prediction_uses_position": 161
+        },
+        {
+          "example_id": "validation_910000014_B",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              161
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 0
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              171
+            ],
+            "total_positions": 172,
+            "outside_training_positions": 0
+          },
+          "generated_tokens": 11,
+          "first_answer_prediction_uses_position": 161
+        },
+        {
+          "example_id": "validation_910000014_A",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              161
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 0
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              171
+            ],
+            "total_positions": 172,
+            "outside_training_positions": 0
+          },
+          "generated_tokens": 11,
+          "first_answer_prediction_uses_position": 161
+        },
+        {
+          "example_id": "validation_910000008_B",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              161
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 0
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              171
+            ],
+            "total_positions": 172,
+            "outside_training_positions": 0
+          },
+          "generated_tokens": 11,
+          "first_answer_prediction_uses_position": 161
+        },
+        {
+          "example_id": "validation_910000002_A",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              161
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 0
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              171
+            ],
+            "total_positions": 172,
+            "outside_training_positions": 0
+          },
+          "generated_tokens": 11,
+          "first_answer_prediction_uses_position": 161
+        },
+        {
+          "example_id": "validation_910000002_C",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              161
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 0
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              171
+            ],
+            "total_positions": 172,
+            "outside_training_positions": 0
+          },
+          "generated_tokens": 11,
+          "first_answer_prediction_uses_position": 161
+        },
+        {
+          "example_id": "validation_910000017_A",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              161
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 0
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              171
+            ],
+            "total_positions": 172,
+            "outside_training_positions": 0
+          },
+          "generated_tokens": 11,
+          "first_answer_prediction_uses_position": 161
+        },
+        {
+          "example_id": "validation_910000008_C",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              161
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 0
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              171
+            ],
+            "total_positions": 172,
+            "outside_training_positions": 0
+          },
+          "generated_tokens": 11,
+          "first_answer_prediction_uses_position": 161
+        }
+      ]
+    },
+    "expanded": {
+      "examples": 18,
+      "prompt_position_ranges": [
+        [
+          0,
+          230
+        ]
+      ],
+      "outside_training_prompt_counts": {
+        "59": 18
+      },
+      "outside_training_all_forward_counts": {
+        "61": 3,
+        "68": 15
+      },
+      "first_answer_prediction_positions": [
+        230
+      ],
+      "per_example": [
+        {
+          "example_id": "validation_910000000_C",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000003_C",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000014_C",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              232
+            ],
+            "total_positions": 233,
+            "outside_training_positions": 61
+          },
+          "generated_tokens": 3,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000017_C",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000017_B",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000008_A",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000003_A",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000003_B",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000000_B",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000000_A",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000002_B",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000014_B",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              232
+            ],
+            "total_positions": 233,
+            "outside_training_positions": 61
+          },
+          "generated_tokens": 3,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000014_A",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              232
+            ],
+            "total_positions": 233,
+            "outside_training_positions": 61
+          },
+          "generated_tokens": 3,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000008_B",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000002_A",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000002_C",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000017_A",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000008_C",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        }
+      ]
+    },
+    "control": {
+      "examples": 18,
+      "prompt_position_ranges": [
+        [
+          0,
+          230
+        ]
+      ],
+      "outside_training_prompt_counts": {
+        "59": 18
+      },
+      "outside_training_all_forward_counts": {
+        "68": 18
+      },
+      "first_answer_prediction_positions": [
+        230
+      ],
+      "per_example": [
+        {
+          "example_id": "validation_910000000_C",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000003_C",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000014_C",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000017_C",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000017_B",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000008_A",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000003_A",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000003_B",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000000_B",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000000_A",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000002_B",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000014_B",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000014_A",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000008_B",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000002_A",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000002_C",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000017_A",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000008_C",
+          "prompt": {
+            "positions_zero_based": [
+              0,
+              230
+            ],
+            "total_positions": 231,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              0,
+              239
+            ],
+            "total_positions": 240,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        }
+      ]
+    },
+    "shifted": {
+      "examples": 18,
+      "prompt_position_ranges": [
+        [
+          69,
+          230
+        ]
+      ],
+      "outside_training_prompt_counts": {
+        "59": 18
+      },
+      "outside_training_all_forward_counts": {
+        "68": 1,
+        "76": 6,
+        "77": 11
+      },
+      "first_answer_prediction_positions": [
+        230
+      ],
+      "per_example": [
+        {
+          "example_id": "validation_910000000_C",
+          "prompt": {
+            "positions_zero_based": [
+              69,
+              230
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              69,
+              239
+            ],
+            "total_positions": 171,
+            "outside_training_positions": 68
+          },
+          "generated_tokens": 10,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000003_C",
+          "prompt": {
+            "positions_zero_based": [
+              69,
+              230
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              69,
+              248
+            ],
+            "total_positions": 180,
+            "outside_training_positions": 77
+          },
+          "generated_tokens": 19,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000014_C",
+          "prompt": {
+            "positions_zero_based": [
+              69,
+              230
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              69,
+              247
+            ],
+            "total_positions": 179,
+            "outside_training_positions": 76
+          },
+          "generated_tokens": 18,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000017_C",
+          "prompt": {
+            "positions_zero_based": [
+              69,
+              230
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              69,
+              247
+            ],
+            "total_positions": 179,
+            "outside_training_positions": 76
+          },
+          "generated_tokens": 18,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000017_B",
+          "prompt": {
+            "positions_zero_based": [
+              69,
+              230
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              69,
+              247
+            ],
+            "total_positions": 179,
+            "outside_training_positions": 76
+          },
+          "generated_tokens": 18,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000008_A",
+          "prompt": {
+            "positions_zero_based": [
+              69,
+              230
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              69,
+              248
+            ],
+            "total_positions": 180,
+            "outside_training_positions": 77
+          },
+          "generated_tokens": 19,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000003_A",
+          "prompt": {
+            "positions_zero_based": [
+              69,
+              230
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              69,
+              248
+            ],
+            "total_positions": 180,
+            "outside_training_positions": 77
+          },
+          "generated_tokens": 19,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000003_B",
+          "prompt": {
+            "positions_zero_based": [
+              69,
+              230
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              69,
+              248
+            ],
+            "total_positions": 180,
+            "outside_training_positions": 77
+          },
+          "generated_tokens": 19,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000000_B",
+          "prompt": {
+            "positions_zero_based": [
+              69,
+              230
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              69,
+              248
+            ],
+            "total_positions": 180,
+            "outside_training_positions": 77
+          },
+          "generated_tokens": 19,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000000_A",
+          "prompt": {
+            "positions_zero_based": [
+              69,
+              230
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              69,
+              248
+            ],
+            "total_positions": 180,
+            "outside_training_positions": 77
+          },
+          "generated_tokens": 19,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000002_B",
+          "prompt": {
+            "positions_zero_based": [
+              69,
+              230
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              69,
+              248
+            ],
+            "total_positions": 180,
+            "outside_training_positions": 77
+          },
+          "generated_tokens": 19,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000014_B",
+          "prompt": {
+            "positions_zero_based": [
+              69,
+              230
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              69,
+              247
+            ],
+            "total_positions": 179,
+            "outside_training_positions": 76
+          },
+          "generated_tokens": 18,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000014_A",
+          "prompt": {
+            "positions_zero_based": [
+              69,
+              230
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              69,
+              247
+            ],
+            "total_positions": 179,
+            "outside_training_positions": 76
+          },
+          "generated_tokens": 18,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000008_B",
+          "prompt": {
+            "positions_zero_based": [
+              69,
+              230
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              69,
+              248
+            ],
+            "total_positions": 180,
+            "outside_training_positions": 77
+          },
+          "generated_tokens": 19,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000002_A",
+          "prompt": {
+            "positions_zero_based": [
+              69,
+              230
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              69,
+              248
+            ],
+            "total_positions": 180,
+            "outside_training_positions": 77
+          },
+          "generated_tokens": 19,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000002_C",
+          "prompt": {
+            "positions_zero_based": [
+              69,
+              230
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              69,
+              248
+            ],
+            "total_positions": 180,
+            "outside_training_positions": 77
+          },
+          "generated_tokens": 19,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000017_A",
+          "prompt": {
+            "positions_zero_based": [
+              69,
+              230
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              69,
+              247
+            ],
+            "total_positions": 179,
+            "outside_training_positions": 76
+          },
+          "generated_tokens": 18,
+          "first_answer_prediction_uses_position": 230
+        },
+        {
+          "example_id": "validation_910000008_C",
+          "prompt": {
+            "positions_zero_based": [
+              69,
+              230
+            ],
+            "total_positions": 162,
+            "outside_training_positions": 59
+          },
+          "all_positions_looked_up_during_generation": {
+            "positions_zero_based": [
+              69,
+              248
+            ],
+            "total_positions": 180,
+            "outside_training_positions": 77
+          },
+          "generated_tokens": 19,
+          "first_answer_prediction_uses_position": 230
+        }
+      ]
+    }
+  },
+  "source_sha256": {
+    "D:\\COMP 560\\soccer-transfer-llm-project\\checkpoints\\balanced_nationality_run2\\config.json": "fd90291177f2c9e09a84d11fa4ce56ef2c34c5b516b838a444ee8c1436df0872",
+    "D:\\COMP 560\\soccer-transfer-llm-project\\checkpoints\\balanced_nationality_run2\\train_examples.jsonl": "9f5818ccaa9b81fb60fbb4bbab694ef43b4b2fd84a07e7187c5d8d6a0cf9fa9c",
+    "D:\\COMP 560\\soccer-transfer-llm-project\\checkpoints\\balanced_nationality_run2\\tokenizer.json": "4d02481de67962676a5e9f10766520e4fcb5e8877695a1750c66c9b10d3a2be7",
+    "D:\\COMP 560\\soccer-transfer-llm-project\\checkpoints\\balanced_nationality_run2\\metrics.jsonl": "8181037c45946f385f29cdc50a9140738a86ebe93cc76ee47c86590cad0237e8",
+    "D:\\COMP 560\\soccer-transfer-llm-project\\checkpoints\\balanced_nationality_run2\\summary.json": "4fe2957d8199db62ea1af26e9e6906fd6a2c419e370fb1a88eaa7ee0e37184ff",
+    "D:\\COMP 560\\soccer-transfer-llm-project\\experiments\\results\\matched_nationality_control_run2.json": "405e6159f07590ac84223208b91bdd8d78b5d1ecc9aa31e8d0e71ade8e7f6c2c",
+    "D:\\COMP 560\\soccer-transfer-llm-project\\experiments\\results\\nationality_position_shift_run2.json": "b8b47dbae40bbc08b615141e23e162d32662cb00fef66fbb0947a41ab538498c"
+  },
+  "limitation": "Positions outside the training input span were never looked up in training forwards. This does not measure whether their weights changed (e.g. via weight decay) or isolate their effect on accuracy."
+}
