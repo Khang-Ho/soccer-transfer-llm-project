@@ -1,0 +1,761 @@
+{
+  "source_sha256": {
+    "config.json": "fd90291177f2c9e09a84d11fa4ce56ef2c34c5b516b838a444ee8c1436df0872",
+    "model.pth": "c28b8dc58d89503da19daca7719c23d0d5da07d9195c8963a3f2e098cab3211e",
+    "tokenizer.json": "4d02481de67962676a5e9f10766520e4fcb5e8877695a1750c66c9b10d3a2be7",
+    "train_examples.jsonl": "9f5818ccaa9b81fb60fbb4bbab694ef43b4b2fd84a07e7187c5d8d6a0cf9fa9c",
+    "validation_examples.jsonl": "709896644b051db8470009f70fba11326fb8cafa758dea86327122325364efdd",
+    "predictions_after.jsonl": "37a762365e950f4e9a3d1366a9ea7207485359b0e649cc7fe498286a4c89c2ef"
+  },
+  "shift_report_sha256": "b8b47dbae40bbc08b615141e23e162d32662cb00fef66fbb0947a41ab538498c",
+  "coverage_report_sha256": "88d785a92b609663adf9e897e939d2b49c6766c313eebcd5e618cd01b802febe",
+  "probe_sha256": "8665838e33a7152096dae569a825a2636b23799177c9ac8a3cec7a385c316888",
+  "torch_version": "2.14.1+cpu",
+  "device": "cpu",
+  "checkpoint_steps": 3000,
+  "expected_token": "T",
+  "prompt_tokens": 162,
+  "training_positions": [
+    0,
+    171
+  ],
+  "results": [
+    {
+      "offset": 0,
+      "prompt_position_range": [
+        0,
+        161
+      ],
+      "first_token_prediction_position": 161,
+      "all_prompt_positions_seen_in_training": true,
+      "correct": 18,
+      "total": 18,
+      "mean_p_T": 0.9998361733224657,
+      "p_T_range": [
+        0.9998351335525513,
+        0.9998369216918945
+      ],
+      "picked_token_counts": {
+        "T": 18
+      },
+      "examples": [
+        {
+          "example_id": "validation_910000000_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9998366832733154,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000003_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9998362064361572,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000014_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9998356103897095,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000017_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9998359680175781,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000017_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9998363256454468,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000008_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.999835729598999,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000003_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9998364448547363,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000003_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9998362064361572,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000000_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9998366832733154,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000000_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9998369216918945,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000002_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9998364448547363,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000014_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9998359680175781,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000014_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9998359680175781,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000008_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9998354911804199,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000002_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9998365640640259,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000002_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9998363256454468,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000017_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9998364448547363,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000008_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9998351335525513,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "offset": 1,
+      "prompt_position_range": [
+        1,
+        162
+      ],
+      "first_token_prediction_position": 162,
+      "all_prompt_positions_seen_in_training": true,
+      "correct": 18,
+      "total": 18,
+      "mean_p_T": 0.8535348441865709,
+      "p_T_range": [
+        0.8369859457015991,
+        0.8716801404953003
+      ],
+      "picked_token_counts": {
+        "T": 18
+      },
+      "examples": [
+        {
+          "example_id": "validation_910000000_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.8404678702354431,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000003_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.8563072085380554,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000014_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.869985044002533,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000017_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.8592074513435364,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000017_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.8559454679489136,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000008_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.8530235290527344,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000003_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.858010470867157,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000003_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.8530458211898804,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000000_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.8369859457015991,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000000_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.8423082232475281,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000002_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.8437904119491577,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000014_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.866826593875885,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000014_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.8716801404953003,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000008_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.8479394912719727,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000002_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.8488200306892395,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000002_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.8469943404197693,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000017_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.8610343337059021,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000008_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.8512548208236694,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "offset": 5,
+      "prompt_position_range": [
+        5,
+        166
+      ],
+      "first_token_prediction_position": 166,
+      "all_prompt_positions_seen_in_training": true,
+      "correct": 18,
+      "total": 18,
+      "mean_p_T": 0.9945631722609202,
+      "p_T_range": [
+        0.9930633902549744,
+        0.9963041543960571
+      ],
+      "picked_token_counts": {
+        "T": 18
+      },
+      "examples": [
+        {
+          "example_id": "validation_910000000_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9937111139297485,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000003_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.994438648223877,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000014_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9963041543960571,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000017_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9960448145866394,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000017_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9957835674285889,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000008_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9940924048423767,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000003_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.994404673576355,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000003_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.993915855884552,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000000_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9930633902549744,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000000_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.99367755651474,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000002_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9931087493896484,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000014_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9960882663726807,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000014_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9962980151176453,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000008_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9935457110404968,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000002_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.993727445602417,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000002_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9937683343887329,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000017_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9960391521453857,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000008_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.994125247001648,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "offset": 10,
+      "prompt_position_range": [
+        10,
+        171
+      ],
+      "first_token_prediction_position": 171,
+      "all_prompt_positions_seen_in_training": true,
+      "correct": 0,
+      "total": 18,
+      "mean_p_T": 5.929383627921602e-05,
+      "p_T_range": [
+        5.634252374875359e-05,
+        6.406691682059318e-05
+      ],
+      "picked_token_counts": {
+        "<eos>": 18
+      },
+      "examples": [
+        {
+          "example_id": "validation_910000000_C",
+          "picked_token_id": 2,
+          "picked_token": "<eos>",
+          "expected_probability": 5.6972963648149744e-05,
+          "correct": false
+        },
+        {
+          "example_id": "validation_910000003_C",
+          "picked_token_id": 2,
+          "picked_token": "<eos>",
+          "expected_probability": 5.740020060329698e-05,
+          "correct": false
+        },
+        {
+          "example_id": "validation_910000014_C",
+          "picked_token_id": 2,
+          "picked_token": "<eos>",
+          "expected_probability": 6.141779158497229e-05,
+          "correct": false
+        },
+        {
+          "example_id": "validation_910000017_C",
+          "picked_token_id": 2,
+          "picked_token": "<eos>",
+          "expected_probability": 6.0716694861184806e-05,
+          "correct": false
+        },
+        {
+          "example_id": "validation_910000017_B",
+          "picked_token_id": 2,
+          "picked_token": "<eos>",
+          "expected_probability": 6.346746522467583e-05,
+          "correct": false
+        },
+        {
+          "example_id": "validation_910000008_A",
+          "picked_token_id": 2,
+          "picked_token": "<eos>",
+          "expected_probability": 5.714615326724015e-05,
+          "correct": false
+        },
+        {
+          "example_id": "validation_910000003_A",
+          "picked_token_id": 2,
+          "picked_token": "<eos>",
+          "expected_probability": 5.752624201704748e-05,
+          "correct": false
+        },
+        {
+          "example_id": "validation_910000003_B",
+          "picked_token_id": 2,
+          "picked_token": "<eos>",
+          "expected_probability": 6.0233658587094396e-05,
+          "correct": false
+        },
+        {
+          "example_id": "validation_910000000_B",
+          "picked_token_id": 2,
+          "picked_token": "<eos>",
+          "expected_probability": 5.9810481616295874e-05,
+          "correct": false
+        },
+        {
+          "example_id": "validation_910000000_A",
+          "picked_token_id": 2,
+          "picked_token": "<eos>",
+          "expected_probability": 5.712892016163096e-05,
+          "correct": false
+        },
+        {
+          "example_id": "validation_910000002_B",
+          "picked_token_id": 2,
+          "picked_token": "<eos>",
+          "expected_probability": 5.911563494009897e-05,
+          "correct": false
+        },
+        {
+          "example_id": "validation_910000014_B",
+          "picked_token_id": 2,
+          "picked_token": "<eos>",
+          "expected_probability": 6.406691682059318e-05,
+          "correct": false
+        },
+        {
+          "example_id": "validation_910000014_A",
+          "picked_token_id": 2,
+          "picked_token": "<eos>",
+          "expected_probability": 6.161152123240754e-05,
+          "correct": false
+        },
+        {
+          "example_id": "validation_910000008_B",
+          "picked_token_id": 2,
+          "picked_token": "<eos>",
+          "expected_probability": 5.9918547776760533e-05,
+          "correct": false
+        },
+        {
+          "example_id": "validation_910000002_A",
+          "picked_token_id": 2,
+          "picked_token": "<eos>",
+          "expected_probability": 5.6458615290466696e-05,
+          "correct": false
+        },
+        {
+          "example_id": "validation_910000002_C",
+          "picked_token_id": 2,
+          "picked_token": "<eos>",
+          "expected_probability": 5.634252374875359e-05,
+          "correct": false
+        },
+        {
+          "example_id": "validation_910000017_A",
+          "picked_token_id": 2,
+          "picked_token": "<eos>",
+          "expected_probability": 6.0916365328012034e-05,
+          "correct": false
+        },
+        {
+          "example_id": "validation_910000008_C",
+          "picked_token_id": 2,
+          "picked_token": "<eos>",
+          "expected_probability": 5.703835631720722e-05,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "offset": 69,
+      "prompt_position_range": [
+        69,
+        230
+      ],
+      "first_token_prediction_position": 230,
+      "all_prompt_positions_seen_in_training": false,
+      "correct": 18,
+      "total": 18,
+      "mean_p_T": 0.9938028587235345,
+      "p_T_range": [
+        0.9925007224082947,
+        0.9950044751167297
+      ],
+      "picked_token_counts": {
+        "T": 18
+      },
+      "examples": [
+        {
+          "example_id": "validation_910000000_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9932992458343506,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000003_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9939018487930298,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000014_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9950044751167297,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000017_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9948920011520386,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000017_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9946613907814026,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000008_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9934552311897278,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000003_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9939141869544983,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000003_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9935911893844604,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000000_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9929023385047913,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000000_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9933205842971802,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000002_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9925007224082947,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000014_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9948022365570068,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000014_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.994999885559082,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000008_B",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9930596351623535,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000002_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9929341077804565,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000002_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9928931593894958,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000017_A",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9948902130126953,
+          "correct": true
+        },
+        {
+          "example_id": "validation_910000008_C",
+          "picked_token_id": 61,
+          "picked_token": "T",
+          "expected_probability": 0.9934290051460266,
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "method": "Same prompt IDs at each offset; one model forward per prompt. P(T) uses the generation vocabulary after masking PAD/BOS/UNK.",
+  "limitation": "Only the first answer token is scored. Seen positions need not have seen the same token or served the same role during training."
+}

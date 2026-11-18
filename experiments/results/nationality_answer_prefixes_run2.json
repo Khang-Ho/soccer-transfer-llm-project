@@ -1,0 +1,4739 @@
+{
+  "source_sha256": {
+    "D:\\COMP 560\\soccer-transfer-llm-project\\checkpoints\\balanced_nationality_run2\\config.json": "fd90291177f2c9e09a84d11fa4ce56ef2c34c5b516b838a444ee8c1436df0872",
+    "D:\\COMP 560\\soccer-transfer-llm-project\\checkpoints\\balanced_nationality_run2\\model.pth": "c28b8dc58d89503da19daca7719c23d0d5da07d9195c8963a3f2e098cab3211e",
+    "D:\\COMP 560\\soccer-transfer-llm-project\\checkpoints\\balanced_nationality_run2\\tokenizer.json": "4d02481de67962676a5e9f10766520e4fcb5e8877695a1750c66c9b10d3a2be7",
+    "D:\\COMP 560\\soccer-transfer-llm-project\\checkpoints\\balanced_nationality_run2\\validation_examples.jsonl": "709896644b051db8470009f70fba11326fb8cafa758dea86327122325364efdd",
+    "D:\\COMP 560\\soccer-transfer-llm-project\\experiments\\results\\nationality_position_shift_run2.json": "b8b47dbae40bbc08b615141e23e162d32662cb00fef66fbb0947a41ab538498c"
+  },
+  "probe_sha256": "d3389f3737ee64e8df44bb90e91f35f5c54df9eaccbce94fab26ed46c726d681",
+  "torch_version": "2.14.1+cpu",
+  "checkpoint_steps": 3000,
+  "conditions": {
+    "original": {
+      "offset": 0,
+      "free_exact_token_matches": 18,
+      "first_free_error_counts": [],
+      "correct_prefix_summary": [
+        {
+          "answer_step_one_based": 1,
+          "given_prefix": "",
+          "expected_tokens": [
+            "T"
+          ],
+          "correct": 18,
+          "total": 18,
+          "mean_expected_probability": 0.9998361733224657,
+          "picked_tokens": {
+            "T": 18
+          },
+          "letter_correct_by_class": null
+        },
+        {
+          "answer_step_one_based": 2,
+          "given_prefix": "T",
+          "expected_tokens": [
+            "e"
+          ],
+          "correct": 18,
+          "total": 18,
+          "mean_expected_probability": 0.999870691034529,
+          "picked_tokens": {
+            "e": 18
+          },
+          "letter_correct_by_class": null
+        },
+        {
+          "answer_step_one_based": 3,
+          "given_prefix": "Te",
+          "expected_tokens": [
+            "s"
+          ],
+          "correct": 18,
+          "total": 18,
+          "mean_expected_probability": 0.9998536772198148,
+          "picked_tokens": {
+            "s": 18
+          },
+          "letter_correct_by_class": null
+        },
+        {
+          "answer_step_one_based": 4,
+          "given_prefix": "Tes",
+          "expected_tokens": [
+            "t"
+          ],
+          "correct": 18,
+          "total": 18,
+          "mean_expected_probability": 0.9997583958837721,
+          "picked_tokens": {
+            "t": 18
+          },
+          "letter_correct_by_class": null
+        },
+        {
+          "answer_step_one_based": 5,
+          "given_prefix": "Test",
+          "expected_tokens": [
+            "l"
+          ],
+          "correct": 18,
+          "total": 18,
+          "mean_expected_probability": 0.9997798734241061,
+          "picked_tokens": {
+            "l": 18
+          },
+          "letter_correct_by_class": null
+        },
+        {
+          "answer_step_one_based": 6,
+          "given_prefix": "Testl",
+          "expected_tokens": [
+            "a"
+          ],
+          "correct": 18,
+          "total": 18,
+          "mean_expected_probability": 0.9998404847251045,
+          "picked_tokens": {
+            "a": 18
+          },
+          "letter_correct_by_class": null
+        },
+        {
+          "answer_step_one_based": 7,
+          "given_prefix": "Testla",
+          "expected_tokens": [
+            "n"
+          ],
+          "correct": 18,
+          "total": 18,
+          "mean_expected_probability": 0.9998608297771878,
+          "picked_tokens": {
+            "n": 18
+          },
+          "letter_correct_by_class": null
+        },
+        {
+          "answer_step_one_based": 8,
+          "given_prefix": "Testlan",
+          "expected_tokens": [
+            "d"
+          ],
+          "correct": 18,
+          "total": 18,
+          "mean_expected_probability": 0.9997740983963013,
+          "picked_tokens": {
+            "d": 18
+          },
+          "letter_correct_by_class": null
+        },
+        {
+          "answer_step_one_based": 9,
+          "given_prefix": "Testland",
+          "expected_tokens": [
+            " "
+          ],
+          "correct": 18,
+          "total": 18,
+          "mean_expected_probability": 0.9998621874385409,
+          "picked_tokens": {
+            " ": 18
+          },
+          "letter_correct_by_class": null
+        },
+        {
+          "answer_step_one_based": 10,
+          "given_prefix": "Testland ",
+          "expected_tokens": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correct": 18,
+          "total": 18,
+          "mean_expected_probability": 0.9990428984165192,
+          "picked_tokens": {
+            "C": 6,
+            "B": 6,
+            "A": 6
+          },
+          "letter_correct_by_class": {
+            "A": {
+              "correct": 6,
+              "total": 6
+            },
+            "B": {
+              "correct": 6,
+              "total": 6
+            },
+            "C": {
+              "correct": 6,
+              "total": 6
+            }
+          }
+        },
+        {
+          "answer_step_one_based": 11,
+          "given_prefix": "Testland C",
+          "expected_tokens": [
+            "<eos>"
+          ],
+          "correct": 18,
+          "total": 18,
+          "mean_expected_probability": 0.9997790190908644,
+          "picked_tokens": {
+            "<eos>": 18
+          },
+          "letter_correct_by_class": null
+        }
+      ],
+      "examples": [
+        {
+          "example_id": "validation_910000000_C",
+          "expected_answer": "Testland C",
+          "saved_prediction": "Testland C",
+          "saved_stop_reason": "eos",
+          "first_free_error": null,
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 161,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9998366832733154,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 162,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.9998700618743896,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 163,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.999853253364563,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 164,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9997580647468567,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 165,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.99978107213974,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 166,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9998412132263184,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 167,
+              "picked_token_id": 87,
+              "picked_token": "n",
+              "expected_probability": 0.9998600482940674,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 168,
+              "picked_token_id": 77,
+              "picked_token": "d",
+              "expected_probability": 0.9997729659080505,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 169,
+              "picked_token_id": 9,
+              "picked_token": " ",
+              "expected_probability": 0.9998621940612793,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 44,
+              "expected_token": "C",
+              "prediction_position_zero_based": 170,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.9986774325370789,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland C",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 171,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9998124241828918,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000003_C",
+          "expected_answer": "Testland C",
+          "saved_prediction": "Testland C",
+          "saved_stop_reason": "eos",
+          "first_free_error": null,
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 161,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9998362064361572,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 162,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.9998703002929688,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 163,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.9998534917831421,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 164,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9997585415840149,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 165,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9997813105583191,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 166,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9998399019241333,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 167,
+              "picked_token_id": 87,
+              "picked_token": "n",
+              "expected_probability": 0.9998602867126465,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 168,
+              "picked_token_id": 77,
+              "picked_token": "d",
+              "expected_probability": 0.9997747540473938,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 169,
+              "picked_token_id": 9,
+              "picked_token": " ",
+              "expected_probability": 0.9998629093170166,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 44,
+              "expected_token": "C",
+              "prediction_position_zero_based": 170,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.9986788630485535,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland C",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 171,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9998117089271545,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000014_C",
+          "expected_answer": "Testland C",
+          "saved_prediction": "Testland C",
+          "saved_stop_reason": "eos",
+          "first_free_error": null,
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 161,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9998356103897095,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 162,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.9998719692230225,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 163,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.9998544454574585,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 164,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9997579455375671,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 165,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9997780919075012,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 166,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9998430013656616,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 167,
+              "picked_token_id": 87,
+              "picked_token": "n",
+              "expected_probability": 0.9998619556427002,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 168,
+              "picked_token_id": 77,
+              "picked_token": "d",
+              "expected_probability": 0.9997732043266296,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 169,
+              "picked_token_id": 9,
+              "picked_token": " ",
+              "expected_probability": 0.9998605251312256,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 44,
+              "expected_token": "C",
+              "prediction_position_zero_based": 170,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.9986672401428223,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland C",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 171,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9998161196708679,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000017_C",
+          "expected_answer": "Testland C",
+          "saved_prediction": "Testland C",
+          "saved_stop_reason": "eos",
+          "first_free_error": null,
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 161,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9998359680175781,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 162,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.999872088432312,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 163,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.9998542070388794,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 164,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9997583031654358,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 165,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9997768998146057,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 166,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9998428821563721,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 167,
+              "picked_token_id": 87,
+              "picked_token": "n",
+              "expected_probability": 0.9998619556427002,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 168,
+              "picked_token_id": 77,
+              "picked_token": "d",
+              "expected_probability": 0.9997736811637878,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 169,
+              "picked_token_id": 9,
+              "picked_token": " ",
+              "expected_probability": 0.9998606443405151,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 44,
+              "expected_token": "C",
+              "prediction_position_zero_based": 170,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.9986594915390015,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland C",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 171,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9998161196708679,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000017_B",
+          "expected_answer": "Testland B",
+          "saved_prediction": "Testland B",
+          "saved_stop_reason": "eos",
+          "first_free_error": null,
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 161,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9998363256454468,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 162,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.999872088432312,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 163,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.999854326248169,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 164,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9997583031654358,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 165,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9997772574424744,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 166,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9998419284820557,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 167,
+              "picked_token_id": 87,
+              "picked_token": "n",
+              "expected_probability": 0.9998621940612793,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 168,
+              "picked_token_id": 77,
+              "picked_token": "d",
+              "expected_probability": 0.9997739195823669,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 169,
+              "picked_token_id": 9,
+              "picked_token": " ",
+              "expected_probability": 0.9998608827590942,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 43,
+              "expected_token": "B",
+              "prediction_position_zero_based": 170,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.9989184141159058,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland B",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 171,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.999692440032959,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000008_A",
+          "expected_answer": "Testland A",
+          "saved_prediction": "Testland A",
+          "saved_stop_reason": "eos",
+          "first_free_error": null,
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 161,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.999835729598999,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 162,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.9998703002929688,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 163,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.9998533725738525,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 164,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9997592568397522,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 165,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9997802376747131,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 166,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9998393058776855,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 167,
+              "picked_token_id": 87,
+              "picked_token": "n",
+              "expected_probability": 0.9998601675033569,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 168,
+              "picked_token_id": 77,
+              "picked_token": "d",
+              "expected_probability": 0.9997746348381042,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 169,
+              "picked_token_id": 9,
+              "picked_token": " ",
+              "expected_probability": 0.9998629093170166,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 42,
+              "expected_token": "A",
+              "prediction_position_zero_based": 170,
+              "picked_token_id": 42,
+              "picked_token": "A",
+              "expected_probability": 0.9995157718658447,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland A",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 171,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9998342990875244,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000003_A",
+          "expected_answer": "Testland A",
+          "saved_prediction": "Testland A",
+          "saved_stop_reason": "eos",
+          "first_free_error": null,
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 161,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9998364448547363,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 162,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.9998704195022583,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 163,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.9998534917831421,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 164,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.999758780002594,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 165,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9997814297676086,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 166,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9998400211334229,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 167,
+              "picked_token_id": 87,
+              "picked_token": "n",
+              "expected_probability": 0.9998602867126465,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 168,
+              "picked_token_id": 77,
+              "picked_token": "d",
+              "expected_probability": 0.999775230884552,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 169,
+              "picked_token_id": 9,
+              "picked_token": " ",
+              "expected_probability": 0.9998632669448853,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 42,
+              "expected_token": "A",
+              "prediction_position_zero_based": 170,
+              "picked_token_id": 42,
+              "picked_token": "A",
+              "expected_probability": 0.9995150566101074,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland A",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 171,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9998326301574707,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000003_B",
+          "expected_answer": "Testland B",
+          "saved_prediction": "Testland B",
+          "saved_stop_reason": "eos",
+          "first_free_error": null,
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 161,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9998362064361572,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 162,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.9998700618743896,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 163,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.9998536109924316,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 164,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9997586607933044,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 165,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9997815489768982,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 166,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9998387098312378,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 167,
+              "picked_token_id": 87,
+              "picked_token": "n",
+              "expected_probability": 0.9998602867126465,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 168,
+              "picked_token_id": 77,
+              "picked_token": "d",
+              "expected_probability": 0.9997747540473938,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 169,
+              "picked_token_id": 9,
+              "picked_token": " ",
+              "expected_probability": 0.9998631477355957,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 43,
+              "expected_token": "B",
+              "prediction_position_zero_based": 170,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.9989515542984009,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland B",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 171,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9996932744979858,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000000_B",
+          "expected_answer": "Testland B",
+          "saved_prediction": "Testland B",
+          "saved_stop_reason": "eos",
+          "first_free_error": null,
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 161,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9998366832733154,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 162,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.9998699426651001,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 163,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.999853253364563,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 164,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9997580647468567,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 165,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9997811913490295,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 166,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9998401403427124,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 167,
+              "picked_token_id": 87,
+              "picked_token": "n",
+              "expected_probability": 0.9998600482940674,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 168,
+              "picked_token_id": 77,
+              "picked_token": "d",
+              "expected_probability": 0.9997729659080505,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 169,
+              "picked_token_id": 9,
+              "picked_token": " ",
+              "expected_probability": 0.999862551689148,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 43,
+              "expected_token": "B",
+              "prediction_position_zero_based": 170,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.9989342093467712,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland B",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 171,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9996834993362427,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000000_A",
+          "expected_answer": "Testland A",
+          "saved_prediction": "Testland A",
+          "saved_stop_reason": "eos",
+          "first_free_error": null,
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 161,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9998369216918945,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 162,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.9998701810836792,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 163,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.999853253364563,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 164,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9997583031654358,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 165,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.99978107213974,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 166,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.999841570854187,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 167,
+              "picked_token_id": 87,
+              "picked_token": "n",
+              "expected_probability": 0.9998598098754883,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 168,
+              "picked_token_id": 77,
+              "picked_token": "d",
+              "expected_probability": 0.9997734427452087,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 169,
+              "picked_token_id": 9,
+              "picked_token": " ",
+              "expected_probability": 0.999862551689148,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 42,
+              "expected_token": "A",
+              "prediction_position_zero_based": 170,
+              "picked_token_id": 42,
+              "picked_token": "A",
+              "expected_probability": 0.9995150566101074,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland A",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 171,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9998335838317871,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000002_B",
+          "expected_answer": "Testland B",
+          "saved_prediction": "Testland B",
+          "saved_stop_reason": "eos",
+          "first_free_error": null,
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 161,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9998364448547363,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 162,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.9998694658279419,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 163,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.9998530149459839,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 164,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9997578263282776,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 165,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9997811913490295,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 166,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9998372793197632,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 167,
+              "picked_token_id": 87,
+              "picked_token": "n",
+              "expected_probability": 0.9998606443405151,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 168,
+              "picked_token_id": 77,
+              "picked_token": "d",
+              "expected_probability": 0.9997746348381042,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 169,
+              "picked_token_id": 9,
+              "picked_token": " ",
+              "expected_probability": 0.9998632669448853,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 43,
+              "expected_token": "B",
+              "prediction_position_zero_based": 170,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.9989495873451233,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland B",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 171,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9996944665908813,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000014_B",
+          "expected_answer": "Testland B",
+          "saved_prediction": "Testland B",
+          "saved_stop_reason": "eos",
+          "first_free_error": null,
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 161,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9998359680175781,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 162,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.9998718500137329,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 163,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.9998546838760376,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 164,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9997581839561462,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 165,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.999778687953949,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 166,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9998421669006348,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 167,
+              "picked_token_id": 87,
+              "picked_token": "n",
+              "expected_probability": 0.9998619556427002,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 168,
+              "picked_token_id": 77,
+              "picked_token": "d",
+              "expected_probability": 0.9997735619544983,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 169,
+              "picked_token_id": 9,
+              "picked_token": " ",
+              "expected_probability": 0.9998607635498047,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 43,
+              "expected_token": "B",
+              "prediction_position_zero_based": 170,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.9989302754402161,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland B",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 171,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9996955394744873,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000014_A",
+          "expected_answer": "Testland A",
+          "saved_prediction": "Testland A",
+          "saved_stop_reason": "eos",
+          "first_free_error": null,
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 161,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9998359680175781,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 162,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.9998719692230225,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 163,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.9998544454574585,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 164,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9997581839561462,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 165,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9997784495353699,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 166,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9998432397842407,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 167,
+              "picked_token_id": 87,
+              "picked_token": "n",
+              "expected_probability": 0.9998617172241211,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 168,
+              "picked_token_id": 77,
+              "picked_token": "d",
+              "expected_probability": 0.9997736811637878,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 169,
+              "picked_token_id": 9,
+              "picked_token": " ",
+              "expected_probability": 0.9998610019683838,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 42,
+              "expected_token": "A",
+              "prediction_position_zero_based": 170,
+              "picked_token_id": 42,
+              "picked_token": "A",
+              "expected_probability": 0.9995158910751343,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland A",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 171,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.999832272529602,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000008_B",
+          "expected_answer": "Testland B",
+          "saved_prediction": "Testland B",
+          "saved_stop_reason": "eos",
+          "first_free_error": null,
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 161,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9998354911804199,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 162,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.9998700618743896,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 163,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.9998536109924316,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 164,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9997592568397522,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 165,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9997802376747131,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 166,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.99983811378479,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 167,
+              "picked_token_id": 87,
+              "picked_token": "n",
+              "expected_probability": 0.9998605251312256,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 168,
+              "picked_token_id": 77,
+              "picked_token": "d",
+              "expected_probability": 0.999774158000946,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 169,
+              "picked_token_id": 9,
+              "picked_token": " ",
+              "expected_probability": 0.9998630285263062,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 43,
+              "expected_token": "B",
+              "prediction_position_zero_based": 170,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.9989577531814575,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland B",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 171,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9996917247772217,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000002_A",
+          "expected_answer": "Testland A",
+          "saved_prediction": "Testland A",
+          "saved_stop_reason": "eos",
+          "first_free_error": null,
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 161,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9998365640640259,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 162,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.999869704246521,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 163,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.9998530149459839,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 164,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9997578263282776,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 165,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9997811913490295,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 166,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9998385906219482,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 167,
+              "picked_token_id": 87,
+              "picked_token": "n",
+              "expected_probability": 0.999860405921936,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 168,
+              "picked_token_id": 77,
+              "picked_token": "d",
+              "expected_probability": 0.999775230884552,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 169,
+              "picked_token_id": 9,
+              "picked_token": " ",
+              "expected_probability": 0.9998632669448853,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 42,
+              "expected_token": "A",
+              "prediction_position_zero_based": 170,
+              "picked_token_id": 42,
+              "picked_token": "A",
+              "expected_probability": 0.9995144605636597,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland A",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 171,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.999832272529602,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000002_C",
+          "expected_answer": "Testland C",
+          "saved_prediction": "Testland C",
+          "saved_stop_reason": "eos",
+          "first_free_error": null,
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 161,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9998363256454468,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 162,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.9998695850372314,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 163,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.9998530149459839,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 164,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9997578263282776,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 165,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9997809529304504,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 166,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9998385906219482,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 167,
+              "picked_token_id": 87,
+              "picked_token": "n",
+              "expected_probability": 0.999860405921936,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 168,
+              "picked_token_id": 77,
+              "picked_token": "d",
+              "expected_probability": 0.9997747540473938,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 169,
+              "picked_token_id": 9,
+              "picked_token": " ",
+              "expected_probability": 0.9998631477355957,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 44,
+              "expected_token": "C",
+              "prediction_position_zero_based": 170,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.9986767172813416,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland C",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 171,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9998078942298889,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000017_A",
+          "expected_answer": "Testland A",
+          "saved_prediction": "Testland A",
+          "saved_stop_reason": "eos",
+          "first_free_error": null,
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 161,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9998364448547363,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 162,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.9998722076416016,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 163,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.9998542070388794,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 164,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9997585415840149,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 165,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9997770190238953,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 166,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9998430013656616,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 167,
+              "picked_token_id": 87,
+              "picked_token": "n",
+              "expected_probability": 0.9998620748519897,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 168,
+              "picked_token_id": 77,
+              "picked_token": "d",
+              "expected_probability": 0.9997739195823669,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 169,
+              "picked_token_id": 9,
+              "picked_token": " ",
+              "expected_probability": 0.9998608827590942,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 42,
+              "expected_token": "A",
+              "prediction_position_zero_based": 170,
+              "picked_token_id": 42,
+              "picked_token": "A",
+              "expected_probability": 0.9995162487030029,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland A",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 171,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9998327493667603,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000008_C",
+          "expected_answer": "Testland C",
+          "saved_prediction": "Testland C",
+          "saved_stop_reason": "eos",
+          "first_free_error": null,
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 161,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9998351335525513,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 162,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.9998701810836792,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 163,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.9998534917831421,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 164,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9997592568397522,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 165,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9997798800468445,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 166,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9998390674591064,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 167,
+              "picked_token_id": 87,
+              "picked_token": "n",
+              "expected_probability": 0.9998601675033569,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 168,
+              "picked_token_id": 77,
+              "picked_token": "d",
+              "expected_probability": 0.9997742772102356,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 169,
+              "picked_token_id": 9,
+              "picked_token": " ",
+              "expected_probability": 0.9998624324798584,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 44,
+              "expected_token": "C",
+              "prediction_position_zero_based": 170,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.9986781477928162,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland C",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 171,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9998093247413635,
+              "correct": true
+            }
+          ]
+        }
+      ]
+    },
+    "shifted": {
+      "offset": 69,
+      "free_exact_token_matches": 0,
+      "first_free_error_counts": [
+        {
+          "step_one_based": 7,
+          "expected": "n",
+          "picked": "t",
+          "count": 18
+        }
+      ],
+      "correct_prefix_summary": [
+        {
+          "answer_step_one_based": 1,
+          "given_prefix": "",
+          "expected_tokens": [
+            "T"
+          ],
+          "correct": 18,
+          "total": 18,
+          "mean_expected_probability": 0.9938028587235345,
+          "picked_tokens": {
+            "T": 18
+          },
+          "letter_correct_by_class": null
+        },
+        {
+          "answer_step_one_based": 2,
+          "given_prefix": "T",
+          "expected_tokens": [
+            "e"
+          ],
+          "correct": 18,
+          "total": 18,
+          "mean_expected_probability": 0.5078379958868027,
+          "picked_tokens": {
+            "e": 18
+          },
+          "letter_correct_by_class": null
+        },
+        {
+          "answer_step_one_based": 3,
+          "given_prefix": "Te",
+          "expected_tokens": [
+            "s"
+          ],
+          "correct": 18,
+          "total": 18,
+          "mean_expected_probability": 0.5933819678094652,
+          "picked_tokens": {
+            "s": 18
+          },
+          "letter_correct_by_class": null
+        },
+        {
+          "answer_step_one_based": 4,
+          "given_prefix": "Tes",
+          "expected_tokens": [
+            "t"
+          ],
+          "correct": 18,
+          "total": 18,
+          "mean_expected_probability": 0.9993389712439643,
+          "picked_tokens": {
+            "t": 18
+          },
+          "letter_correct_by_class": null
+        },
+        {
+          "answer_step_one_based": 5,
+          "given_prefix": "Test",
+          "expected_tokens": [
+            "l"
+          ],
+          "correct": 18,
+          "total": 18,
+          "mean_expected_probability": 0.9710986216862997,
+          "picked_tokens": {
+            "l": 18
+          },
+          "letter_correct_by_class": null
+        },
+        {
+          "answer_step_one_based": 6,
+          "given_prefix": "Testl",
+          "expected_tokens": [
+            "a"
+          ],
+          "correct": 18,
+          "total": 18,
+          "mean_expected_probability": 0.9976226852999793,
+          "picked_tokens": {
+            "a": 18
+          },
+          "letter_correct_by_class": null
+        },
+        {
+          "answer_step_one_based": 7,
+          "given_prefix": "Testla",
+          "expected_tokens": [
+            "n"
+          ],
+          "correct": 0,
+          "total": 18,
+          "mean_expected_probability": 0.11008040606975555,
+          "picked_tokens": {
+            "t": 18
+          },
+          "letter_correct_by_class": null
+        },
+        {
+          "answer_step_one_based": 8,
+          "given_prefix": "Testlan",
+          "expected_tokens": [
+            "d"
+          ],
+          "correct": 0,
+          "total": 18,
+          "mean_expected_probability": 0.2589002690381474,
+          "picked_tokens": {
+            "B": 18
+          },
+          "letter_correct_by_class": null
+        },
+        {
+          "answer_step_one_based": 9,
+          "given_prefix": "Testland",
+          "expected_tokens": [
+            " "
+          ],
+          "correct": 0,
+          "total": 18,
+          "mean_expected_probability": 0.015266387878606716,
+          "picked_tokens": {
+            "C": 18
+          },
+          "letter_correct_by_class": null
+        },
+        {
+          "answer_step_one_based": 10,
+          "given_prefix": "Testland ",
+          "expected_tokens": [
+            "A",
+            "B",
+            "C"
+          ],
+          "correct": 6,
+          "total": 18,
+          "mean_expected_probability": 0.3119711413633518,
+          "picked_tokens": {
+            "B": 18
+          },
+          "letter_correct_by_class": {
+            "A": {
+              "correct": 0,
+              "total": 6
+            },
+            "B": {
+              "correct": 6,
+              "total": 6
+            },
+            "C": {
+              "correct": 0,
+              "total": 6
+            }
+          }
+        },
+        {
+          "answer_step_one_based": 11,
+          "given_prefix": "Testland C",
+          "expected_tokens": [
+            "<eos>"
+          ],
+          "correct": 6,
+          "total": 18,
+          "mean_expected_probability": 0.42524091630346245,
+          "picked_tokens": {
+            "l": 11,
+            "B": 1,
+            "<eos>": 6
+          },
+          "letter_correct_by_class": null
+        }
+      ],
+      "examples": [
+        {
+          "example_id": "validation_910000000_C",
+          "expected_answer": "Testland C",
+          "saved_prediction": "TestlatlB",
+          "saved_stop_reason": "eos",
+          "first_free_error": {
+            "step_one_based": 7,
+            "expected": "n",
+            "picked": "t"
+          },
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 230,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9932992458343506,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 231,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.5320625901222229,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 232,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.6176868677139282,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 233,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9993185997009277,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 234,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9670518636703491,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 235,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9978358149528503,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 236,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.123103067278862,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 237,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.24433334171772003,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 238,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.015795087441802025,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 44,
+              "expected_token": "C",
+              "prediction_position_zero_based": 239,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.08705379068851471,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland C",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 240,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.0780889093875885,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000003_C",
+          "expected_answer": "Testland C",
+          "saved_prediction": "TestlatlandCCtlanB",
+          "saved_stop_reason": "eos",
+          "first_free_error": {
+            "step_one_based": 7,
+            "expected": "n",
+            "picked": "t"
+          },
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 230,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9939018487930298,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 231,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.5157958269119263,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 232,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.5895536541938782,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 233,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9993333220481873,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 234,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9696123600006104,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 235,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9979760050773621,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 236,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.11685444414615631,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 237,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.2573048174381256,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 238,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.015160535462200642,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 44,
+              "expected_token": "C",
+              "prediction_position_zero_based": 239,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.10551968961954117,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland C",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 240,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.07951758056879044,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000014_C",
+          "expected_answer": "Testland C",
+          "saved_prediction": "TestlatBteland CB",
+          "saved_stop_reason": "eos",
+          "first_free_error": {
+            "step_one_based": 7,
+            "expected": "n",
+            "picked": "t"
+          },
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 230,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9950044751167297,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 231,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.4865894913673401,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 232,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.5811331868171692,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 233,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9993695616722107,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 234,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9734691977500916,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 235,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9964041709899902,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 236,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.08027699589729309,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 237,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.20061525702476501,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 238,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.01882721483707428,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 44,
+              "expected_token": "C",
+              "prediction_position_zero_based": 239,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.04076491668820381,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland C",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 240,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.05123972147703171,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000017_C",
+          "expected_answer": "Testland C",
+          "saved_prediction": "TestlatBteland CB",
+          "saved_stop_reason": "eos",
+          "first_free_error": {
+            "step_one_based": 7,
+            "expected": "n",
+            "picked": "t"
+          },
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 230,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9948920011520386,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 231,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.49286699295043945,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 232,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.5891398191452026,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 233,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9993721842765808,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 234,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9742900133132935,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 235,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9964498281478882,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 236,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.08792376518249512,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 237,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.20375627279281616,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 238,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.01662963069975376,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 44,
+              "expected_token": "C",
+              "prediction_position_zero_based": 239,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.03964308276772499,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland C",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 240,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.047864560037851334,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000017_B",
+          "expected_answer": "Testland B",
+          "saved_prediction": "TestlatBteland CB",
+          "saved_stop_reason": "eos",
+          "first_free_error": {
+            "step_one_based": 7,
+            "expected": "n",
+            "picked": "t"
+          },
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 230,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9946613907814026,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 231,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.49485987424850464,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 232,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.587938666343689,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 233,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9993690848350525,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 234,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9742020964622498,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 235,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9968805313110352,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 236,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.08819970488548279,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 237,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.2336374670267105,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 238,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.014832548797130585,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 43,
+              "expected_token": "B",
+              "prediction_position_zero_based": 239,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.9263622164726257,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland B",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 240,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9823009967803955,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000008_A",
+          "expected_answer": "Testland A",
+          "saved_prediction": "TestlatlandCCtlanB",
+          "saved_stop_reason": "eos",
+          "first_free_error": {
+            "step_one_based": 7,
+            "expected": "n",
+            "picked": "t"
+          },
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 230,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9934552311897278,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 231,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.5037769079208374,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 232,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.5733269453048706,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 233,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9993324875831604,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 234,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9720349311828613,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 235,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.998160183429718,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 236,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.11406882107257843,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 237,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.283934086561203,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 238,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.01392657682299614,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 42,
+              "expected_token": "A",
+              "prediction_position_zero_based": 239,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.0001336469140369445,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland A",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 240,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.24405629932880402,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000003_A",
+          "expected_answer": "Testland A",
+          "saved_prediction": "TestlatlandCCtlanB",
+          "saved_stop_reason": "eos",
+          "first_free_error": {
+            "step_one_based": 7,
+            "expected": "n",
+            "picked": "t"
+          },
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 230,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9939141869544983,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 231,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.5170971751213074,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 232,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.5947676301002502,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 233,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9993327260017395,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 234,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9706578850746155,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 235,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9981456995010376,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 236,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.11578883975744247,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 237,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.29087701439857483,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 238,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.014514131471514702,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 42,
+              "expected_token": "A",
+              "prediction_position_zero_based": 239,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.00013418991875369102,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland A",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 240,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.22802774608135223,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000003_B",
+          "expected_answer": "Testland B",
+          "saved_prediction": "TestlatlandCCtlanB",
+          "saved_stop_reason": "eos",
+          "first_free_error": {
+            "step_one_based": 7,
+            "expected": "n",
+            "picked": "t"
+          },
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 230,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9935911893844604,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 231,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.5153464674949646,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 232,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.5881494283676147,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 233,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9993301630020142,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 234,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9695400595664978,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 235,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9982030391693115,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 236,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.11688187718391418,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 237,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.30208104848861694,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 238,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.013503814116120338,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 43,
+              "expected_token": "B",
+              "prediction_position_zero_based": 239,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.8124130368232727,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland B",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 240,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9821977019309998,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000000_B",
+          "expected_answer": "Testland B",
+          "saved_prediction": "TestlatlandCCtlanB",
+          "saved_stop_reason": "eos",
+          "first_free_error": {
+            "step_one_based": 7,
+            "expected": "n",
+            "picked": "t"
+          },
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 230,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9929023385047913,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 231,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.5322697758674622,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 232,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.6159941554069519,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 233,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9993155002593994,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 234,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9669826030731201,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 235,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9980822801589966,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 236,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.12332238256931305,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 237,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.2848224639892578,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 238,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.014074270613491535,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 43,
+              "expected_token": "B",
+              "prediction_position_zero_based": 239,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.8436038494110107,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland B",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 240,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9821013808250427,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000000_A",
+          "expected_answer": "Testland A",
+          "saved_prediction": "TestlatlandCCtlanB",
+          "saved_stop_reason": "eos",
+          "first_free_error": {
+            "step_one_based": 7,
+            "expected": "n",
+            "picked": "t"
+          },
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 230,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9933205842971802,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 231,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.5334312319755554,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 232,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.6228200793266296,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 233,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9993177652359009,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 234,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9681771397590637,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 235,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9980180263519287,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 236,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.1222204640507698,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 237,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.2744765877723694,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 238,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.015116347931325436,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 42,
+              "expected_token": "A",
+              "prediction_position_zero_based": 239,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.00011969129991484806,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland A",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 240,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.2120564728975296,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000002_B",
+          "expected_answer": "Testland B",
+          "saved_prediction": "TestlatlandCCtlanB",
+          "saved_stop_reason": "eos",
+          "first_free_error": {
+            "step_one_based": 7,
+            "expected": "n",
+            "picked": "t"
+          },
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 230,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9925007224082947,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 231,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.5124445557594299,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 232,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.6057248115539551,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 233,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9993119239807129,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 234,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.969206690788269,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 235,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9982799291610718,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 236,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.13885827362537384,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 237,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.3056647777557373,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 238,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.013857404701411724,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 43,
+              "expected_token": "B",
+              "prediction_position_zero_based": 239,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.8062761425971985,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland B",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 240,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9824753999710083,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000014_B",
+          "expected_answer": "Testland B",
+          "saved_prediction": "TestlatBteland CB",
+          "saved_stop_reason": "eos",
+          "first_free_error": {
+            "step_one_based": 7,
+            "expected": "n",
+            "picked": "t"
+          },
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 230,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9948022365570068,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 231,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.4890340268611908,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 232,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.5799299478530884,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 233,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9993661046028137,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 234,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9733877778053284,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 235,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9968420267105103,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 236,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.08047965914011002,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 237,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.23035912215709686,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 238,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.016721978783607483,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 43,
+              "expected_token": "B",
+              "prediction_position_zero_based": 239,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.9240065217018127,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland B",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 240,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9826083183288574,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000014_A",
+          "expected_answer": "Testland A",
+          "saved_prediction": "TestlatBteland CB",
+          "saved_stop_reason": "eos",
+          "first_free_error": {
+            "step_one_based": 7,
+            "expected": "n",
+            "picked": "t"
+          },
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 230,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.994999885559082,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 231,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.4879489243030548,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 232,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.5863916277885437,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 233,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9993689656257629,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 234,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9743882417678833,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 235,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9966907501220703,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 236,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.07956574112176895,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 237,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.22196973860263824,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 238,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.017957717180252075,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 42,
+              "expected_token": "A",
+              "prediction_position_zero_based": 239,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 6.535446300404146e-05,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland A",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 240,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.22076910734176636,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000008_B",
+          "expected_answer": "Testland B",
+          "saved_prediction": "TestlatlandCCtlanB",
+          "saved_stop_reason": "eos",
+          "first_free_error": {
+            "step_one_based": 7,
+            "expected": "n",
+            "picked": "t"
+          },
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 230,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9930596351623535,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 231,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.502100944519043,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 232,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.5665290355682373,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 233,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9993304014205933,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 234,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.970980703830719,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 235,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9982160925865173,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 236,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.11509737372398376,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 237,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.29467180371284485,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 238,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.013003423810005188,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 43,
+              "expected_token": "B",
+              "prediction_position_zero_based": 239,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.8157779574394226,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testland B",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 240,
+              "picked_token_id": 2,
+              "picked_token": "<eos>",
+              "expected_probability": 0.9825284481048584,
+              "correct": true
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000002_A",
+          "expected_answer": "Testland A",
+          "saved_prediction": "TestlatlandCCtlanB",
+          "saved_stop_reason": "eos",
+          "first_free_error": {
+            "step_one_based": 7,
+            "expected": "n",
+            "picked": "t"
+          },
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 230,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9929341077804565,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 231,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.5150377154350281,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 232,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.6123035550117493,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 233,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9993135929107666,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 234,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9703189134597778,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 235,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9982293248176575,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 236,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.1377183496952057,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 237,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.2942717671394348,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 238,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.014883935451507568,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 42,
+              "expected_token": "A",
+              "prediction_position_zero_based": 239,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.00013530190335586667,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland A",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 240,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.22596417367458344,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000002_C",
+          "expected_answer": "Testland C",
+          "saved_prediction": "TestlatlandCCtlanB",
+          "saved_stop_reason": "eos",
+          "first_free_error": {
+            "step_one_based": 7,
+            "expected": "n",
+            "picked": "t"
+          },
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 230,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9928931593894958,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 231,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.513663649559021,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 232,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.6070950031280518,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 233,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9993141889572144,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 234,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9692464470863342,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 235,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9980681538581848,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 236,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.13879522681236267,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 237,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.26049506664276123,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 238,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.015554274432361126,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 44,
+              "expected_token": "C",
+              "prediction_position_zero_based": 239,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.10939622670412064,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland C",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 240,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.07741766422986984,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000017_A",
+          "expected_answer": "Testland A",
+          "saved_prediction": "TestlatBteland CB",
+          "saved_stop_reason": "eos",
+          "first_free_error": {
+            "step_one_based": 7,
+            "expected": "n",
+            "picked": "t"
+          },
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 230,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9948902130126953,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 231,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.4942491948604584,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 232,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.5944018363952637,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 233,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9993717074394226,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 234,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9751867651939392,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 235,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9967346787452698,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 236,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.0872151255607605,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 237,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.22499938309192657,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 238,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.01589585654437542,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 42,
+              "expected_token": "A",
+              "prediction_position_zero_based": 239,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 6.384051812347025e-05,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland A",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 240,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.22102046012878418,
+              "correct": false
+            }
+          ]
+        },
+        {
+          "example_id": "validation_910000008_C",
+          "expected_answer": "Testland C",
+          "saved_prediction": "TestlatlandCCtlanB",
+          "saved_stop_reason": "eos",
+          "first_free_error": {
+            "step_one_based": 7,
+            "expected": "n",
+            "picked": "t"
+          },
+          "prefix_predictions": [
+            {
+              "given_prefix": "",
+              "target_token_id": 61,
+              "expected_token": "T",
+              "prediction_position_zero_based": 230,
+              "picked_token_id": 61,
+              "picked_token": "T",
+              "expected_probability": 0.9934290051460266,
+              "correct": true
+            },
+            {
+              "given_prefix": "T",
+              "target_token_id": 78,
+              "expected_token": "e",
+              "prediction_position_zero_based": 231,
+              "picked_token_id": 78,
+              "picked_token": "e",
+              "expected_probability": 0.5025085806846619,
+              "correct": true
+            },
+            {
+              "given_prefix": "Te",
+              "target_token_id": 92,
+              "expected_token": "s",
+              "prediction_position_zero_based": 232,
+              "picked_token_id": 92,
+              "picked_token": "s",
+              "expected_probability": 0.5679891705513,
+              "correct": true
+            },
+            {
+              "given_prefix": "Tes",
+              "target_token_id": 93,
+              "expected_token": "t",
+              "prediction_position_zero_based": 233,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.9993332028388977,
+              "correct": true
+            },
+            {
+              "given_prefix": "Test",
+              "target_token_id": 85,
+              "expected_token": "l",
+              "prediction_position_zero_based": 234,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.9710415005683899,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testl",
+              "target_token_id": 74,
+              "expected_token": "a",
+              "prediction_position_zero_based": 235,
+              "picked_token_id": 74,
+              "picked_token": "a",
+              "expected_probability": 0.9979918003082275,
+              "correct": true
+            },
+            {
+              "given_prefix": "Testla",
+              "target_token_id": 87,
+              "expected_token": "n",
+              "prediction_position_zero_based": 236,
+              "picked_token_id": 93,
+              "picked_token": "t",
+              "expected_probability": 0.1150771975517273,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testlan",
+              "target_token_id": 77,
+              "expected_token": "d",
+              "prediction_position_zero_based": 237,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.25193482637405396,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland",
+              "target_token_id": 9,
+              "expected_token": " ",
+              "prediction_position_zero_based": 238,
+              "picked_token_id": 44,
+              "picked_token": "C",
+              "expected_probability": 0.014540232717990875,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland ",
+              "target_token_id": 44,
+              "expected_token": "C",
+              "prediction_position_zero_based": 239,
+              "picked_token_id": 43,
+              "picked_token": "B",
+              "expected_probability": 0.10401108860969543,
+              "correct": false
+            },
+            {
+              "given_prefix": "Testland C",
+              "target_token_id": 2,
+              "expected_token": "<eos>",
+              "prediction_position_zero_based": 240,
+              "picked_token_id": 85,
+              "picked_token": "l",
+              "expected_probability": 0.07410155236721039,
+              "correct": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "method": "First mismatch from saved greedy token IDs; then predict each token plus EOS using the correct preceding answer tokens. Probabilities mask PAD/BOS/UNK as in greedy generation.",
+  "limitation": "After a free answer diverges, correct-prefix predictions are diagnostic only. They are not whole-answer accuracy or evidence of a particular internal cause."
+}
