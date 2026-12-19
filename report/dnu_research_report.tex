@@ -1,0 +1,151 @@
+\documentclass[10pt]{article}
+
+% Local copy of the DNU layout is in this directory. Use the instructor's
+% distributed dnu.sty in its place if it is available before submission.
+\usepackage{dnu}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{nicefrac}
+\usepackage{xcolor}
+
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+
+\title{Prompt Layout and Token Position Sensitivity in a Small Transformer}
+
+\author{%
+  Khang Ho\\
+  Deep Network Understanding Lab\\
+  Dickinson College\\
+  \texttt{hok@dickinson.edu}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+  A small language model can answer a question correctly for the wrong reason. This report asks whether a model trained to read a simple transfer table uses the table's content or relies on the prompt layout and absolute token positions. I trained a 99,136-parameter character-level Transformer from scratch on a balanced synthetic nationality task. With the original three-column table, the model answered all 18 validation prompts correctly after 3,000 updates. Adding three irrelevant columns changed the input length from 162 to 231 tokens and reduced exact-match accuracy to 0/18. A paired position-shift test kept every token ID and the causal order fixed, but shifted all positions by 69; accuracy again fell to 0/18. A more targeted intervention changed only the final position used to predict the first answer character. Moving that position from 161 to 171 made the model emit end-of-sequence on all 18 prompts, while restoring the final position to 161 restored the expected character on all 18 prompts. The results show strong prompt- and position-specific behavior in this small model. They do not prove that position is the only mechanism, but they provide a controlled example of why exact-match success should not be treated as evidence of robust information retrieval.
+\end{abstract}
+
+\section{Introduction}
+
+When a model gives a correct answer, it is tempting to conclude that it found the relevant fact in the input. That conclusion can be wrong. Sequence models receive both token identities and position information, so a model may learn a shortcut tied to a familiar prompt layout rather than a stable rule for reading the record. This distinction matters even in a very small task: a system that succeeds only on the layout used during training may fail when an otherwise equivalent record is reformatted.
+
+This report studies the following question: \emph{when a small Transformer answers a table question correctly, does it use the record content robustly, or is its behavior strongly tied to the prompt layout and absolute token positions?} The task is deliberately controlled. The model reads a synthetic soccer-transfer table and generates one of three balanced nationality labels. Because the data are synthetic and the variants are paired, the tests isolate changes in input structure more directly than a natural-dataset comparison would.
+
+The report makes three contributions. First, it establishes a balanced baseline in which all 18 validation prompts are answered correctly. Second, it compares the baseline with an expanded table, a same-length placeholder control, and a uniform position shift. Third, it uses a single-position intervention to test whether the final position alone can change the first answer token. The main finding is that the model's perfect baseline accuracy is highly brittle: changing the layout or position indices can cause systematic failure even when the underlying question and token sequence are otherwise unchanged.
+
+\section{Related Work}
+
+The original Transformer architecture adds positional information to token representations because self-attention by itself does not encode sequence order \cite{vaswani2017attention}. Later work has shown that the choice of positional mechanism affects how well a model extrapolates to lengths or positions not encountered during training; for example, ALiBi changes attention scores using relative distance rather than adding fixed positional embeddings \cite{press2022train}. The present report is a small controlled diagnostic rather than a proposal for a new positional encoding. It complements this line of work by showing, at the scale of a 99K-parameter model, how a trained checkpoint behaves under paired changes to absolute position indices while token IDs and causal order are held fixed.
+
+\section{Experimental Design}
+
+\subsection{Task and data}
+
+The data describe synthetic soccer-transfer records. Each prompt contains a three-column table with \texttt{Player ID}, \texttt{Transfer Date}, and \texttt{Country of Citizenship}, followed by a query asking for the country. The training split contains 36 prompts from 12 base identities, and the validation split contains 18 prompts from 6 identities. Each split is balanced across Testland A, Testland B, and Testland C. The three A/B/C prompts associated with one identity are hypothetical alternatives, not three independent players. Every original validation prompt has 162 input tokens.
+
+\subsection{Model and training}
+
+The model is a character-level causal Transformer trained from fresh random weights. It has 2 layers, 4 attention heads, model width 32, feed-forward width 128, and 99,136 trainable parameters. We used AdamW with learning rate 0.001, weight decay 0.01, gradient clipping at 1.0, batch size 4, and deterministic seed 42. The checkpoint was trained for 3,000 updates. Answers were generated greedily, and an answer counted as correct only when the generated string exactly matched the target and ended with EOS.
+
+\subsection{Paired perturbations}
+
+All perturbations used the same saved checkpoint and the same 18 validation identities. The expanded-table condition appended \texttt{Height (cm)}, \texttt{From Club}, and \texttt{To Club}; this changed the prompt length to 231 tokens and also changed the contents and positions. In the placeholder control, letters and digits in the added fields were replaced by same-length placeholders while spaces and punctuation stayed fixed. In the position-shift condition, the original 162 token IDs were unchanged, but all absolute position indices were shifted by +69.
+
+Finally, a first-token diagnostic scored only the first character of the answer. The normal prompt uses positions 0-161 and predicts the first answer token from position 161. We compared this with a condition whose final position was 171, and with a hybrid condition in which all preceding positions were shifted but the final position was restored to 161. This intervention separates the role of the final position from the rest of the sequence more directly than the full-table perturbations.
+
+\section{Results}
+
+\subsection{Layout and uniform position changes}
+
+The original checkpoint reproduced its saved baseline outputs before every probe. As shown in Table~\ref{tab:paired}, the original table produced 18/18 exact matches and 6/6 complete A/B/C triplets. Adding the three columns caused all 18 outputs to become incorrect. The placeholder control changed only 3 outputs relative to the expanded condition, and none became correct; this indicates that the failure was not simply tied to the literal names or numbers in the added fields. The uniform +69 shift also caused all 18 predictions to become incorrect, despite leaving token IDs and causal order unchanged.
+
+\begin{table}[t]
+  \centering
+  \caption{Paired validation results from the same 3,000-update checkpoint. Exact match requires the complete answer and EOS.}
+  \label{tab:paired}
+  \begin{tabular}{lccc}
+    \toprule
+    Condition & Input tokens & Exact match & Complete triplets \\
+    \midrule
+    Original table & 162 & 18/18 & 6/6 \\
+    Three added columns & 231 & 0/18 & 0/6 \\
+    Placeholder control & 231 & 0/18 & 0/6 \\
+    Same tokens, positions +69 & 162 & 0/18 & 0/6 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+The position sweep gives a more detailed view of the first answer character. At offsets 0, 1, 5, and 69, the model selected the expected initial ``T'' for all 18 prompts. The mean probability of ``T'' was 99.98\%, 85.35\%, 99.46\%, and 99.38\%, respectively. At offset +10, however, the prompt positions were still within the training range (10-171), yet the model selected EOS on all 18 prompts; the mean probability of ``T'' fell to 0.0059\%. Thus, an unfamiliar absolute position is not the only possible explanation for the failure.
+
+\subsection{Single-position intervention}
+
+Table~\ref{tab:last-position} reports the targeted diagnostic. With the original positions, the model selected ``T'' on every prompt. Changing only the last position from 161 to 171 made the model select EOS on every prompt. Repeating the experiment with the earlier positions shifted by +10 but restoring the last position to 161 recovered ``T'' on all 18 prompts. This recovery is a strong local causal signal: in this diagnostic, the final position lookup is sufficient to change the first generated token, while the token IDs and most of the position sequence remain fixed.
+
+\begin{table}[t]
+  \centering
+  \caption{First-token diagnostic. Only the first answer token is scored; ``T'' is the expected first character of every nationality label.}
+  \label{tab:last-position}
+  \begin{tabular}{lccc}
+    \toprule
+    Position condition & Last position & Picked first token & Count \\
+    \midrule
+    Original 0-161 & 161 & T & 18/18 \\
+    Only last position changed & 171 & EOS & 18/18 \\
+    Shifted prefix, last restored & 161 & T & 18/18 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Discussion}
+
+The experiments answer the research question in a qualified but clear way. The model can achieve perfect exact match on the familiar table, but its behavior is not robust to equivalent changes in layout or position. The three-column expansion changes several factors at once, so it cannot by itself identify the cause. The same-length placeholder control shows that the exact added strings are not the whole explanation. The uniform position shift isolates absolute position more cleanly, and the single-position intervention gives the strongest evidence: moving only the final position changes the first output token from the expected character to EOS, while restoring that position restores the expected character.
+
+The result should not be interpreted as proof that the model never uses table content. The model is tiny, the task is synthetic, the validation set is small, and the probes use one checkpoint and one seed. Also, positions 0-171 were available in the model's position table; ``seen during training'' means that the corresponding input positions occurred in training forwards, not that every position was paired with the same token or role. The tests therefore support the narrower claim that prompt position and layout are powerful determinants of this model's behavior.
+
+The later recall pilot provides useful context but not a replacement for this finding. Record-only Stage 2 training caused the model to forget its QA behavior, while QA rehearsal preserved the original QA tasks and produced only a small, seed-sensitive improvement in query-only recall. Those results motivate future work on representations and training objectives, but they do not establish reliable fact recall. For this report, the controlled positional finding is the most reproducible and interpretable contribution.
+
+Two practical solutions follow from the analysis. First, evaluation should include paired layout and position perturbations rather than relying on one familiar prompt format. Second, models intended to generalize across layouts should be trained or adapted with position mechanisms and data augmentation that expose them to varied lengths and placements, then tested on held-out layouts. These solutions do not guarantee robust retrieval, but they directly target the failure mode observed here.
+
+\section{Conclusion}
+
+A small Transformer learned the balanced nationality task perfectly on its original prompt format, yet failed under simple changes to table layout and absolute token positions. A targeted final-position intervention changed all 18 first-token predictions to EOS, and restoring that position recovered all 18 expected first tokens. The main conclusion is that exact-match success on a fixed prompt should not be treated as evidence that the model has learned a layout-independent method for retrieving the requested fact.
+
+The study is intentionally narrow. Larger datasets, multiple random seeds, alternative positional encodings, and tests with genuinely independent records are needed to determine how general this behavior is. Those extensions would test whether the observed shortcut is a property of this small model and training setup or a broader limitation of position-sensitive sequence learning.
+
+\begin{ack}
+  I thank the DNU Lab for the project guidance and feedback that motivated the controlled probes.
+\end{ack}
+
+\appendix
+\section{Use of Artificial Intelligence}
+
+I used Codex as a research assistant for this project. Codex helped me inspect the existing codebase, design controlled experiments, write and test data-preparation and probing scripts, check saved checkpoints, compare paired predictions, and explain training and evaluation metrics. It also helped organize the evidence into tables and draft this report in the DNU template. I reviewed the proposed experimental logic, chose the research question and the main finding, ran the commands on my own machine, saved the screenshots and JSON outputs, and decided which claims were justified by the evidence. I checked the generated scripts and their outputs rather than treating Codex's suggestions as results. The final interpretation, limitations, choice to focus the report on positional sensitivity, and responsibility for accuracy are mine. Codex did not run an unreported experiment or supply an external dataset; the reported values come from the project's saved code, checkpoints, and result files.
+
+\section{Supplementary material}
+
+The project repository contains the full paired predictions and machine-readable result files for the expanded-table, placeholder-control, position-shift, position-coverage, first-token-offset, and last-position probes. It also contains the recall-pilot experiments. The report focuses on the positional experiment because it gives the clearest controlled answer to the research question; the additional artifacts support reproducibility and provide directions for future work.
+
+\begin{thebibliography}{9}
+
+\bibitem{vaswani2017attention}
+A. Vaswani, N. Shazeer, N. Parmar, J. Uszkoreit, L. Jones, A. N. Gomez,
+L. Kaiser, and I. Polosukhin.
+\newblock Attention is all you need.
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2017.
+\newblock \url{https://arxiv.org/abs/1706.03762}.
+
+\bibitem{press2022train}
+O. Press, N. A. Smith, and M. Lewis.
+\newblock Train short, test long: Attention with linear biases enables input length extrapolation.
+\newblock In \emph{International Conference on Learning Representations}, 2022.
+\newblock \url{https://arxiv.org/abs/2108.12409}.
+
+\end{thebibliography}
+
+\end{document}
